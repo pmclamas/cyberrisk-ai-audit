@@ -1,0 +1,43 @@
+# CyberRisk & AI Audit Intelligence Platform
+# Technology-independent repository exclusions
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Credentials and private key material
+credentials.json
+credentials.local.json
+secrets.json
+secrets.local.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local configuration
+*.local
+*.local.json
+*.local.yaml
+*.local.yml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+tmp/
+
+# Local editor configuration
+.vscode/
+.idea/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local development artefacts
+.cache/
