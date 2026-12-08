@@ -1,0 +1,24 @@
+# CyberRisk & AI Audit Intelligence Platform
+# Repository-wide file handling policy
+
+# Normalise text files to LF
+* text=auto eol=lf
+
+# Documentation and structured text
+*.md text
+*.txt text
+*.json text
+*.yaml text
+*.yml text
+*.csv text
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
