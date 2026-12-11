@@ -10,6 +10,8 @@ Project governance establishes the approved scope, engineering methodology, deci
 
 | Document | Identifier | Purpose |
 |---|---|---|
+| [Master Project Charter](master-project-charter.md) | GOV-CHARTER-001 | Consolidated scope, scenarios, release gates and decision history |
+| [Development Roadmap](development-roadmap.md) | GOV-ROADMAP-001 | Phases, milestones, dependencies and indicative effort |
 | [Repository Governance Policy](repository-governance.md) | GOV-REPO-001 | Repository governance model, responsibilities and change management |
 | [Repository Security Baseline](repository-security-baseline.md) | SEC-REPO-001 | Security configuration, evidence provenance and control validation status |
 | [Repository Bootstrap Report](repository-bootstrap-report.md) | REP-BOOTSTRAP-001 | Historical repository foundation, validation evidence and acceptance |
@@ -24,7 +26,6 @@ The status and approval information of each document is maintained in its respec
 
 ## Planned Documentation
 
-- Master Project Charter.
 - Engineering Working Agreement.
 - Requirements baseline.
 - Requirements Traceability Matrix.
@@ -48,6 +49,6 @@ Phase 0 — Project Foundation & Kickoff.
 
 Repository Bootstrap was accepted by the Project Owner on 2026-12-08.
 
-The Master Project Charter requires reconciliation before the definitive requirements baseline is established.
+Charter reconciliation and roadmap decisions RD-001–007 were approved on 2026-12-11. Formal document integration and final kickoff acceptance remain separate; the definitive requirements baseline is planned for Phase 1.
 
 Governance documentation will continue to evolve through controlled changes and Owner Acceptance.
