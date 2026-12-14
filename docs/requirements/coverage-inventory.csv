@@ -1,0 +1,403 @@
+point_id,section,review_point
+AC-01/processes,11,At least 6 processes
+AC-01/assets,11,At least 30 assets (30–40 is a target range)
+AC-01/ai-assets,11,Include 3 AI systems within the asset count
+AC-02/risks,11,At least 30 distinct risk scenarios
+AC-02/ai,11,Include 8 AI risks within the total
+AC-02/ai-002,11,Include 6 risks relating to AI-002 within the AI subset
+AC-03/controls,11,At least 50 distinct controls
+AC-03/ai,11,Include 10 AI controls within the total
+AC-04/outcomes,11,At least 30 distinct UCF requirements or outcomes
+AC-04/ai,11,Include 10 AI requirements or outcomes within that total
+AC-04/mappings,11,100 UCF requirement–control relationships (confirm counting and boundary rules before acceptance)
+AC-04/source,11,Each relationship identifies its source
+AC-04/version,11,Each relationship identifies its source version
+AC-05/actions,11,At least 15 treatment actions
+AC-05/ai,11,Include 5 AI actions within the total
+AC-05/owners,11,Each action has an owner
+AC-05/dates,11,Each action has a date
+AC-05/decisions,11,Record simulated treatment decisions
+AC-06/inventory-001,11,Inventory AI-001
+AC-06/inventory-002,11,Inventory AI-002
+AC-06/inventory-003,11,Inventory AI-003
+AC-06/assessment-002,11,Assess AI-002 in depth
+AC-06/screen-001,11,Screen AI-001
+AC-06/screen-003,11,Screen AI-003
+AC-07/applicability,11,Document AI-002 regulatory applicability
+AC-07/oversight,11,Document AI-002 human oversight
+AC-07/deployment,11,Document the simulated AI-002 deployment decision
+AC-08/evidence,11,For every assessed control record evidence or its explicit absence
+AC-08/integrity,11,Preserve finding integrity
+AC-08/provenance,11,Preserve finding provenance
+AC-09/ucf,11,Unified Control Framework
+AC-09/nis2,11,NIS2 report
+AC-09/dora,11,Separate DORA benchmark
+AC-09/internal-audit,11,Internal Audit Report
+AC-10/s01,11,Demonstrate S01 in depth
+AC-10/s02,11,Demonstrate S02 in depth
+AC-10/s03,11,Demonstrate S03 in depth
+AC-10/trace-s01,11,Trace S01 end to end
+AC-10/trace-s02,11,Trace S02 end to end
+AC-10/trace-s03,11,Trace S03 end to end
+AC-10/retest-s01,11,Retest S01
+AC-10/retest-s02,11,Retest S02
+AC-10/retest-s03,11,Retest S03
+AC-11/checks,11,At least 12 automated checks
+AC-11/breadth,11,Distribute checks across scenarios
+AC-11/fixtures,11,Supply fixtures for each check
+AC-11/expected,11,Define expected results for each check
+AC-12/local-llm,11,Execute a local LLM for S03
+AC-12/isolation,11,Isolate S03 model execution
+AC-12/adversarial,11,Run synthetic adversarial tests
+AC-12/golden,11,Use a golden dataset
+AC-12/assistant,11,Evaluate the audit assistant
+AC-13/deterministic,11,Use deterministic S02 financial calculations
+AC-13/parameters,11,Make the calculation parameters explicit
+AC-13/sensitivities,11,Provide three sensitivities
+AC-13/affected,11,Distinguish affected billing
+AC-13/delayed,11,Distinguish delayed revenue
+AC-13/lost,11,Distinguish permanently lost revenue
+AC-13/costs,11,Distinguish costs
+AC-13/formulas,11,Audit the financial formulas
+AC-14/fastapi,11,Functional FastAPI interface
+AC-14/streamlit,11,Functional Streamlit dashboard
+AC-14/sqlite,11,Reconcile KPIs with SQLite
+AC-14/csv,11,Export CSV
+AC-14/pdf,11,Export PDF
+AC-14/json,11,Export JSON
+AC-14/notice,11,"Include a simulation notice in each CSV, PDF and JSON export"
+AC-15/tests,11,All tests pass
+AC-15/lines,11,At least 80% line coverage of GRC domain logic
+AC-15/ai,11,Include AI paths in the measured domain
+AC-15/finance,11,Include finance paths in the measured domain
+AC-15/reproduction,11,Reproduce the results
+AC-16/install,11,Clean installation
+AC-16/docs,11,Documentation in English
+AC-16/secrets,11,No secrets
+AC-16/real-data,11,No real data
+AC-16/licence,11,Licence check
+AC-16/release,11,Versioned v1.0 release
+DEL-GRC/profile,10,Organisation Profile
+DEL-GRC/scope,10,Audit Scope
+DEL-GRC/methodology,10,Audit Methodology
+DEL-GRC/assets,10,Asset Inventory
+DEL-GRC/ai-inventory,10,AI Inventory
+DEL-GRC/cyber-risks,10,Cyber Risk Register
+DEL-GRC/ai-risks,10,AI Risk Register
+DEL-GRC/ucf,10,Unified Control Framework
+DEL-GRC/mapping,10,Multi-Framework Mapping Matrix
+DEL-GRC/applicability,10,Regulatory Applicability Matrix
+DEL-GRC/soa,10,Illustrative Statement of Applicability
+DEL-GRC/assessment,10,Control Assessment
+DEL-GRC/evidence,10,Evidence Register
+DEL-GRC/gap,10,Gap Analysis
+DEL-GRC/remediation,10,Remediation Tracker
+DEL-GRC/internal-audit,10,Internal Audit Report
+DEL-GRC/nis2,10,NIS2 Assessment
+DEL-GRC/dora,10,Separate DORA-aligned Resilience Benchmark
+DEL-GRC/third-party,10,Limited Third-Party Risk Assessment
+DEL-GRC/executive,10,Executive Risk Report
+DEL-AI/assessment,10,AI-002 Risk Assessment
+DEL-AI/governance,10,AI Governance Policy
+DEL-AI/oversight,10,Human Oversight Policy
+DEL-AI/applicability,10,AI Act applicability by workflow
+DEL-AI/deployment,10,Simulated AI deployment decision
+DEL-AI/dataset,10,Local evaluation dataset
+DEL-AI/evaluation,10,AI Security Evaluation Report
+DEL-AI/assistant,10,AI Auditor Assistant Evaluation
+DEL-FIN/assumptions,10,Financial Assumptions Register
+DEL-FIN/disruption,10,Report S02 billing disruption
+DEL-FIN/exposure,10,Report S02 revenue exposure
+DEL-FIN/affected,10,Sensitivity scenarios show affected billing
+DEL-FIN/delay,10,Sensitivity scenarios show delay
+DEL-FIN/recoverable,10,Sensitivity scenarios show recoverable revenue
+DEL-FIN/permanent,10,Sensitivity scenarios show permanent loss
+DEL-FIN/costs,10,Sensitivity scenarios show response costs
+DEL-ENG/api,10,Local API
+DEL-ENG/dashboard,10,Local dashboard
+DEL-ENG/database,10,SQLite database reference subject to AC-14 change control
+DEL-ENG/fixtures,10,Synthetic fixtures
+DEL-ENG/engine,10,Audit engine
+DEL-ENG/tests,10,Tests
+DEL-ENG/coverage,10,Test coverage
+DEL-ENG/setup,10,Reproducible setup
+DEL-ENG/scripts,10,Scripts
+DEL-ENG/diagrams,10,Architectural diagrams
+DEL-ENG/adrs,10,Architecture Decision Records
+DEL-ENG/readme,10,English README
+DEL-ENG/dictionary,10,Data dictionary
+DEL-ENG/sources,10,Source and version register
+DEL-ENG/tag,10,Release tag
+DEL-ENG/case-study,10,CV and interview case study
+MOD-M01/assets,3,Record assets
+MOD-M01/processes,3,Record business processes
+MOD-M01/owners,3,Identify owners
+MOD-M01/dependencies,3,Identify dependencies
+MOD-M01/criticality,3,Record criticality
+MOD-M01/ai,3,Include AI systems
+MOD-M02/inherent,3,Assess inherent risk
+MOD-M02/current,3,Assess current residual risk
+MOD-M02/target,3,Assess target residual risk
+MOD-M02/impact,3,Assess multiple impact dimensions
+MOD-M03/controls,3,Maintain a control catalogue
+MOD-M03/references,3,Record normative references
+MOD-M03/applicability,3,Assess applicability
+MOD-M03/mappings,3,Support many-to-many mappings
+MOD-M04/design,3,Assess control design
+MOD-M04/effectiveness,3,Assess control effectiveness
+MOD-M04/integrity,3,Assess evidence integrity
+MOD-M04/findings,3,Record findings
+MOD-M04/exceptions,3,Record exceptions
+MOD-M05/mitigate,3,Support mitigation
+MOD-M05/accept,3,Support acceptance
+MOD-M05/transfer,3,Support transfer
+MOD-M05/avoid,3,Support avoidance
+MOD-M05/owners,3,Assign owners
+MOD-M05/deadlines,3,Assign deadlines
+MOD-M05/retests,3,Record retests
+MOD-M05/decisions,3,Record decisions
+MOD-M06/auditor,3,Auditor view
+MOD-M06/risk,3,Risk view
+MOD-M06/executive,3,Executive view
+MOD-M06/metrics,3,Derive metrics from data
+MOD-M06/pdf,3,PDF export
+MOD-M06/csv,3,CSV export
+MOD-M06/json,3,JSON export
+MOD-M07/inventory,3,Maintain AI inventory
+MOD-M07/purposes,3,Record intended purposes
+MOD-M07/flows,3,Record data flows
+MOD-M07/risks,3,Record AI risks
+MOD-M07/oversight,3,Record oversight
+MOD-M07/applicability,3,Assess applicability
+MOD-M07/decisions,3,Record simulated AI decisions
+CAP-AUDIT/count,3,At least 12 executable checks
+CAP-AUDIT/determinism,3,Use deterministic checks
+CAP-AUDIT/iam,3,Include IAM controls
+CAP-AUDIT/recovery,3,Include recovery controls
+CAP-AUDIT/billing,3,Include billing controls
+CAP-AUDIT/ai,3,Include AI controls
+CAP-EVIDENCE/chain,3,"Trace test to evidence, finding, risk, control and action"
+CAP-EVIDENCE/hash,3,Calculate SHA-256
+CAP-EVIDENCE/time,3,Record timestamps
+CAP-EVIDENCE/state,3,Preserve state
+CAP-EVIDENCE/history,3,Preserve history
+CAP-EVALUATION/model,3,Use one small local LLM
+CAP-EVALUATION/isolation,3,Isolate model execution
+CAP-EVALUATION/adversarial,3,Use synthetic adversarial tests
+CAP-EVALUATION/golden,3,Evaluate against a golden dataset
+CAP-ASSISTANT/read-only,3,Answer read-only questions
+CAP-ASSISTANT/classification,3,Suggest preliminary classifications
+CAP-ASSISTANT/drafts,3,Produce draft suggestions
+CAP-ASSISTANT/references,3,Cite evidence
+CAP-ASSISTANT/oversight,3,Require human review
+CAP-FINANCE/determinism,3,Model deterministic financial scenarios
+CAP-FINANCE/billing,3,Calculate affected billing
+CAP-FINANCE/delay,3,Distinguish delayed revenue
+CAP-FINANCE/recoverable,3,Identify recoverable revenue
+CAP-FINANCE/loss,3,Calculate permanent loss
+CAP-FINANCE/costs,3,Calculate recovery costs
+CAP-FINANCE/sensitivity,3,Compare sensitivity scenarios
+CAP-API/local,3,Limit the REST API to local use
+CAP-API/assets,3,Asset endpoints
+CAP-API/controls,3,Control endpoints
+CAP-API/audits,3,Audit endpoints
+CAP-API/findings,3,Finding endpoints
+CAP-API/risks,3,Risk endpoints
+CAP-API/reports,3,Report endpoints
+CAP-DASHBOARD/persistence,3,Read persistent data
+CAP-DASHBOARD/auditor,3,Auditor view
+CAP-DASHBOARD/grc,3,GRC view
+CAP-DASHBOARD/management,3,Management view
+CAP-DASHBOARD/charts,3,Derive charts from queries
+SCN-S01/ehr,4,Audit privileged access to EHR
+SCN-S01/pacs,4,Audit privileged access to PACS
+SCN-S01/administration,4,Audit privileged access to administrative systems
+SCN-S01/users,4,Include synthetic users
+SCN-S01/roles,4,Include roles
+SCN-S01/memberships,4,Include memberships
+SCN-S01/accounts,4,Include privileged accounts
+SCN-S01/mfa,4,Include MFA status
+SCN-S01/reviews,4,Include access reviews
+SCN-S01/events,4,Include authentication events
+SCN-S01/policy,4,Include IAM policy
+SCN-S01/evidence,4,Produce configuration evidence
+SCN-S01/findings,4,Record access control findings
+SCN-S01/risks,4,"Assess confidentiality, integrity and continuity impacts separately"
+SCN-S01/mapping,4,Map findings to controls
+SCN-S01/treatment,4,Remediate control failures
+SCN-S01/retest,4,Retest controls
+SCN-S01/causality,4,Require explicit causality for financial effects
+SCN-S01/compromise,4,Do not infer a real compromise from control failure
+SCN-S01/sequence,4,Deliver S01 as the first end-to-end slice
+SCN-S02/simulation,4,Simulate service unavailability without malware execution
+SCN-S02/dependencies,4,"Include EHR, PACS and ERP dependencies"
+SCN-S02/availability,4,Use availability inputs
+SCN-S02/backup,4,Use backup failures
+SCN-S02/recovery,4,Include recovery tests
+SCN-S02/rto,4,Include RTO inputs
+SCN-S02/rpo,4,Include RPO inputs
+SCN-S02/billing,4,Include daily billing volumes
+SCN-S02/queues,4,Include billing queues
+SCN-S02/costs,4,Include extraordinary costs
+SCN-S02/findings,4,Report resilience findings
+SCN-S02/care,4,Assess continuity of care
+SCN-S02/exposure,4,Report affected billing
+SCN-S02/delay,4,Model delay scenarios
+SCN-S02/loss,4,Model loss scenarios
+SCN-S02/costs-scenarios,4,Model cost scenarios
+SCN-S02/treatment,4,Record treatment
+SCN-S02/clinical,4,Do not monetise clinical harm or patient lives
+SCN-S02/suppliers,4,Include clinical software and cloud or backup suppliers in the limited third-party assessment
+SCN-S03/screen-001,4,Screen AI-001 Medical Imaging AI
+SCN-S03/screen-003,4,Screen AI-003 Demand Forecasting AI
+SCN-S03/deep-002,4,Assess AI-002 Generative Documentation Assistant in depth
+SCN-S03/purpose,4,Separate intended purposes by workflow
+SCN-S03/flows,4,Separate data flows by workflow
+SCN-S03/controls,4,Separate controls by workflow
+SCN-S03/risk,4,Separate risks by workflow
+SCN-S03/applicability,4,Separate regulatory applicability by workflow
+SCN-S03/injection,4,Assess prompt injection within the approved synthetic evaluation boundary
+SCN-S03/classification,4,Assess classification contamination within the approved boundary
+SCN-S03/leakage,4,Assess synthetic-data leakage
+SCN-S03/validation,4,Assess output validation
+SCN-S03/human,4,Assess human approval
+SCN-S03/register,4,Produce the AI risk register
+SCN-S03/assessment,4,Produce the AI-002 assessment
+SCN-S03/ai-act,4,Report AI Act applicability
+SCN-S03/evaluation,4,Report technical evaluation results
+SCN-S03/metrics,4,Report technical metrics
+SCN-S03/oversight,4,Provide an oversight policy
+SCN-S03/decision,4,Record simulated deployment decision
+SCN-S03/limits,4,"Document limits on clinical safety, bias and compliance claims"
+SCN-S03/suppliers,4,Include model suppliers and updates in the limited third-party assessment
+RULE-SCOPE/neutral,1,One sector-neutral platform and one synthetic healthcare example
+RULE-SCOPE/synthetic,1,Use synthetic fixtures only
+RULE-SCOPE/patients,1,Exclude real patient records
+RULE-SCOPE/credentials,1,Exclude real credentials
+RULE-SCOPE/confidential,1,Exclude confidential information
+RULE-SCOPE/clinical,1,Exclude operational clinical inference
+RULE-SCOPE/lab,1,Use only expressly authorised controlled labs
+RULE-SCOPE/ransomware,1,No real ransomware execution
+RULE-SCOPE/production,1,No production integrations
+RULE-SCOPE/deployment,1,No public production deployment
+RULE-SCOPE/connectors,1,No real connectors
+RULE-SCOPE/auth,1,No enterprise authentication
+RULE-SCOPE/tenancy,1,No multi-tenancy
+RULE-SCOPE/architecture,1,No microservices
+RULE-SCOPE/assurance,1,"Prevent claims of certification, legal opinion, clinical validation, independent audit or production approval"
+RULE-SCOPE/evidence,1,Never infer a favourable finding from missing evidence
+RULE-SCOPE/distinctions,1,"Keep control implementation, effectiveness and legal compliance separate"
+RULE-SCOPE/history,1,"Preserve provenance, versions and review history"
+RULE-SCOPE/reproduction,1,Preserve reproducibility
+RULE-SCOPE/ordinal,1,Keep ordinal scores distinct from probabilities and monetary loss
+RULE-SCOPE/safety,1,Keep patient safety independent of financial impact
+RULE-SCOPE/continuity,1,Keep care continuity independent of financial impact
+RULE-SCOPE/suggestions,1,Treat AI output as untrusted suggestions
+RULE-SCOPE/approval,1,Exclude autonomous AI approval
+RULE-SCOPE/writes,1,Prohibit AI changes to evidence
+RULE-SCOPE/foss,1,Require free and open-source product dependencies
+RULE-SCOPE/tooling,1,No mandatory commercial development assistant at runtime
+RULE-MHG/profile,2,"Use the fictional MHG Portuguese private hospital profile of 300 beds and approximately 1,200 staff"
+RULE-MHG/services,2,"Cover emergency, ICU, operating theatre, imaging, laboratory and administration"
+RULE-MHG/systems,2,"Represent EHR, PACS, LIS, ERP and billing, IAM and Active Directory, endpoints, connected medical devices, networks, cloud and ICT suppliers"
+RULE-MHG/roles,2,Represent the simulated stakeholders in section 2
+RULE-MHG/approvals,2,Label simulated approvals as such
+RULE-AUDIT/workflow,5,Preserve the section 5 audit sequence from scope to retest and reports
+RULE-AUDIT/review,5,Include simulated auditor review
+RULE-AUDIT/execution,5,"Maintain pass, fail, not_run and error for check execution"
+RULE-AUDIT/implementation,5,"Maintain implemented, partial, missing and unknown for implementation"
+RULE-AUDIT/assessment,5,Maintain the five requirement assessment states in section 5
+RULE-AUDIT/remediation,5,Maintain a separate remediation state
+RULE-AUDIT/inconclusive,5,Require an explicit treatment of inconclusive evidence in Phase 2
+RULE-AUDIT/claims,5,No compliance conclusion from an isolated pass
+RULE-AUDIT/matrix,5,Use an ordinal 5 by 5 likelihood and impact matrix
+RULE-AUDIT/dimensions,5,"Separate patient safety, continuity, confidentiality and privacy, integrity, legal and regulatory, and financial impact"
+RULE-AUDIT/residual,5,Support current residual risk with existing control evidence
+RULE-AUDIT/target,5,Treat target residual risk as conditional
+RULE-AUDIT/scoring,5,Do not reduce risk automatically because a control exists
+RULE-UCF/identity,5,"Version controls, requirements, framework versions and mappings separately"
+RULE-UCF/types,5,"Support direct, partial and thematic mappings"
+RULE-UCF/provenance,5,Record mapping source and version
+RULE-UCF/rationale,5,Record mapping rationale and review
+RULE-UCF/equivalence,5,Do not assume equivalence from a mapping
+RULE-UCF/coverage,5,Distinguish assessment coverage from results among applicable assessed items
+RULE-UCF/exclusions,5,Distinguish unassessed from not applicable
+RULE-UCF/dora,5,Use DORA only as a separate voluntary benchmark for MHG
+RULE-EVIDENCE/evidence-id,5,Preserve evidence_id
+RULE-EVIDENCE/audit-run-id,5,Preserve audit_run_id
+RULE-EVIDENCE/control-id,5,Preserve control_id
+RULE-EVIDENCE/test-id,5,Preserve test_id
+RULE-EVIDENCE/source-type,5,Preserve source_type
+RULE-EVIDENCE/collected-at,5,Preserve collected_at
+RULE-EVIDENCE/sha256,5,Preserve sha256
+RULE-EVIDENCE/original-path,5,Preserve original_path
+RULE-EVIDENCE/dataset-version,5,Preserve dataset_version
+RULE-EVIDENCE/metadata,5,Preserve metadata
+RULE-EVIDENCE/simulation-flag,5,Preserve simulation_flag
+RULE-EVIDENCE/findings,5,Preserve finding links
+RULE-EVIDENCE/trust,5,Interpret hashes against a trusted reference without inferring truth of origin
+RULE-EVIDENCE/absence,5,Preserve the missing-evidence state
+RULE-EVIDENCE/history,5,Preserve prior assessments and traceability
+RULE-FINANCE/revenue,6,Input daily_processed_revenue
+RULE-FINANCE/outage,6,Input outage_days
+RULE-FINANCE/volume,6,Input affected_billing_volume
+RULE-FINANCE/recovery,6,Input recovery_share
+RULE-FINANCE/loss,6,Input permanent_loss_share
+RULE-FINANCE/recovery-costs,6,Input recovery_costs
+RULE-FINANCE/extra-costs,6,Input extraordinary_operating_costs
+RULE-FINANCE/shares,6,Keep recovery and permanent loss shares mutually consistent
+RULE-FINANCE/costs,6,Separate recovery and extraordinary operating costs without overlap
+RULE-FINANCE/formulas,6,"Validate formulas, units and rounding in Phases 2 and 7"
+RULE-FINANCE/delay,6,Keep delayed billing distinct from permanent loss
+RULE-FINANCE/currency,6,Report in EUR
+RULE-FINANCE/parameters,6,Disclose parameters and calculation method
+RULE-FINANCE/sensitivities,6,"Include optimistic, central and pessimistic scenarios"
+RULE-FINANCE/limits,6,State sources and limitations
+RULE-FINANCE/simulation,6,Permit Monte Carlo only after justified distributions and separately approved scope
+RULE-FINANCE/overlap,6,Prevent duplicate loss across S01 and S02
+RULE-AI/code,7,Review model code licences
+RULE-AI/weights,7,Review model weight licences
+RULE-AI/resources,7,Review workstation feasibility
+RULE-AI/documents,7,Test instructions embedded in documents
+RULE-AI/authorisation,7,Test tool authorisation
+RULE-AI/positive,7,Include positive golden cases
+RULE-AI/negative,7,Include negative golden cases
+RULE-AI/adversarial,7,Include adversarial golden cases
+RULE-AI/expected,7,Specify expected behaviours
+RULE-AI/denominators,7,Define metric denominators and avoid invented rates
+RULE-AI/access,7,Limit access to authorised read-only evidence
+RULE-AI/output,7,Return structured suggested outputs
+RULE-AI/citation,7,"Include evidence_id, rationale and limitations"
+RULE-AI/correction,7,Preserve human review and correction
+RULE-AI/roles,7,Record intended purpose and provider and deployer roles
+RULE-AI/changes,7,Record changes and oversight
+RULE-AI/evaluation,7,Record results and uncertainty
+RULE-AI/decision,7,Record simulated deployment or suspension decisions
+RULE-AI/classification,7,Assess by purpose and workflow independently of the GRC score
+RULE-SOURCES/nis2,8,"Assess NIS2 and Portuguese RJC applicability, governance, reporting, supply chain and gaps"
+RULE-SOURCES/gdpr,8,"Assess GDPR conditionally, including privacy, security and DPIA screening"
+RULE-SOURCES/ai-act,8,"Assess AI Act applicability by system, purpose, workflow, roles, classification and transitional dates"
+RULE-SOURCES/csf,8,Use NIST CSF 2.0 as a framework
+RULE-SOURCES/rmf,8,Use NIST AI RMF 1.0 and NIST AI 600-1 as guidance
+RULE-SOURCES/owasp,8,Use OWASP LLM Top 10 as a technical taxonomy and test reference
+RULE-SOURCES/iso-security,8,"Include ISO/IEC 27001, 27002 and 27005 in the standards review"
+RULE-SOURCES/iso-health,8,Include ISO 27799
+RULE-SOURCES/iso-ai,8,Include ISO/IEC 42001 and 23894
+RULE-SOURCES/iso-continuity,8,Include ISO 22301
+RULE-SOURCES/dora,8,Keep the DORA resilience benchmark separate
+RULE-SOURCES/currency,8,"Revalidate primary sources, editions, dates, exceptions and applicability in Phase 2 and before release"
+RULE-SOURCES/register,8,Maintain versioned source records
+RULE-SOURCES/licensing,8,Use legitimately accessible ISO content without unauthorised reproduction
+RULE-SOURCES/soa,8,Limit the illustrative SoA to selected controls
+RULE-DATA/paid,9,No mandatory paid services
+RULE-DATA/cloud,9,No mandatory cloud services
+RULE-DATA/relationships,9,Use explicit data relationships
+RULE-DATA/versions,9,Keep audited or immutable assessment versions
+RULE-DATA/orphans,9,Exclude orphan evidence
+RULE-DATA/outputs,9,Reproduce quantitative outputs
+RULE-DATA/transactions,9,Control transactions
+RULE-DATA/simulation,9,Flag synthetic data
+RULE-DATA/kpis,9,Derive dashboard KPIs from data
+RULE-CONTROLS/subsets,11,Count AI subsets within totals
+RULE-CONTROLS/manual,11,"Record assessment state, mapping and rationale for remaining controls beyond automated checks"
+RULE-CONTROLS/breadth,11,Keep the hospital risk catalogue distinct from the three deep scenarios

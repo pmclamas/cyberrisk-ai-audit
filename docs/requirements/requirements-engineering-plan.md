@@ -3,14 +3,16 @@
 | Attribute | Value |
 |---|---|
 | Document ID | REQ-PLAN-001 |
-| Version | 1.0 |
-| Date | 2026-12-11 |
+| Version | 1.1 proposed · product target V1.0 unchanged |
+| Date | 2026-12-14 |
 | Project | CyberRisk & AI Audit Intelligence Platform |
 | Owner | Pedro Lamas |
-| Status | Content accepted and integrated via [PR #12](https://github.com/pmclamas/cyberrisk-ai-audit/pull/12) on 2026-12-11 |
+| Status | Proposed amendment for [Finding 02 · Issue #15](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) · Owner review pending |
+| Accepted revision | [v1.0 at the review base](https://github.com/pmclamas/cyberrisk-ai-audit/blob/a32aae18657e5de07df73aee56c03523298f7815/docs/requirements/requirements-engineering-plan.md) · accepted and integrated via [PR #12](https://github.com/pmclamas/cyberrisk-ai-audit/pull/12) on 2026-12-11 |
+| Amendment base | `a32aae18657e5de07df73aee56c03523298f7815` |
 | Step closure | 2026-12-14 · Owner accepted Step 1.1 with recorded limitations · [Project state](../../PROJECT_STATE.md) |
-| Phase / Step | Phase 1 / Step 1.1 |
-| Reference commit | `23d9e25c63d3b3c69effcfb27f810bc34eed9577` |
+| Phase / Step | Phase 1 / Step 1.1 method · proposed refinement during Step 1.2 planning |
+| Step 1.1 reference commit | `23d9e25c63d3b3c69effcfb27f810bc34eed9577` |
 | Repository path | `docs/requirements/requirements-engineering-plan.md` |
 
 ## 1. Purpose and scope
@@ -98,10 +100,11 @@ PRS and RTM must cover the following **without treating the gate as already met*
 | Scenarios | S01 Privileged Identity; S02 Operational Resilience, Billing & Financial Risk; S03 AI Security & Governance, including AI-002 deep assessment |
 | Shared capabilities | Audit Engine, Evidence & Findings, AI Security Evaluation, read-only AI Audit Assistant, deterministic Financial Risk Engine, local REST API, persistent dashboard |
 | Release gates | AC-01–AC-16, with count targets, evidence states, checks, local AI evaluation, financial reconciliation, reporting, coverage, release integrity |
+| Charter §10 deliverables | Review every GRC and audit, AI, finance and engineering deliverable independently of gate identifiers. Preserve the limited third-party assessment across S02 and S03. |
 | Constraints | Exclusively synthetic MHG data, authorised isolated labs, no real malware or clinical execution, no real production connectors, no production deployment, no enterprise auth/multi-tenancy/microservices V1.0, free/open-source runtime and model dependencies |
 | Cross-cutting | Provenance, versioned mappings, applicability before compliance claims, clinical harm not monetised, no duplicate financial loss, read-only AI recommendations requiring human review |
 
-**Gate inventory for mechanical coverage checks:** AC-01, AC-02, AC-03, AC-04, AC-05, AC-06, AC-07, AC-08, AC-09, AC-10, AC-11, AC-12, AC-13, AC-14, AC-15, AC-16. These are references to release gates, not individually satisfied criteria.
+Gate identifiers measure **presence** only. Reconcile the [source inventory](coverage-inventory.csv) against Charter §§1–11 before reviewing any derived mappings. Its individual review points expose separate obligations, thresholds, exclusions and qualifiers. Keep the six views separate. For example, a link to FastAPI leaves six other AC-14 points unresolved. The Financial Assumptions Register still needs its own trace even if all gates have full links.
 
 **Specific caution:** AC-14 names FastAPI, Streamlit and SQLite. These are currently a reference implementation tied to a release gate, not evidence that a definitive stack was already approved. Any change affecting AC-14 requires change control.
 
@@ -116,12 +119,22 @@ Minimum RTM relationships:
 **Phase 1 completeness checks:**
 
 - 100% of approved requirements have an explicit authoritative source, acceptance criterion, planned verification method, status and target phase.
-- All M01–M07, S01–S03, seven shared capabilities and AC-01–AC-16 have at least one valid derived requirement or an explicit tracked gap. Approval of M01 requires unresolved blocking gaps to be dispositioned.
+- For each group, require a reviewed full link for **every** expected point. One valid reference establishes presence only. Count distinct points using the independent inventory as denominator. Missing, partial, pending and gap records receive no credit. A gap overrides any link to its point. Record its reason, owner and closure condition.
+- Report planned derivation separately from links to approved revisions. Check the actual wording, acceptance criteria, verification and review evidence using the [coverage review procedure](coverage-review.md). Reject orphan or stale references. Technical verification and release acceptance require separate evidence.
+- Resolve blocking gaps before milestone M01. An accepted exception retains its gap and rationale until approved change control revises the source and expected set. Never remove an obligation to improve a result.
 - Requirements without implementation or test evidence retain `Not yet available`; no fictitious test, issue, PR, ADR or pass result.
 - Mapping `direct`, `partial`, and `thematic` for future UCF control/requirement relationships is **not equivalence**, and is distinct from engineering RTM coverage.
 - Forward and backward trace checks must detect orphan requirements and untraced implementation artefacts as implementation begins.
 
-Suggested future RTM fields: `requirement_id`, `source_ref`, `module_id`, `scenario_id`, `capability_id`, `release_gate_id`, `phase_id`, `design_ref`, `adr_ref`, `issue_ref`, `implementation_ref`, `test_ref`, `evidence_ref`, `owner_acceptance_ref`, `status`, `gap_id`.
+Suggested future RTM fields include `point_id`, `requirement_id`, `source_ref`, `module_id`, `milestone_id`, `scenario_id`, `capability_id`, `release_gate_id`, `phase_id`, `design_ref`, `adr_ref`, `issue_ref`, `implementation_ref`, `test_ref`, `evidence_ref`, `owner_acceptance_ref`, `status` and `gap_id`. Keep `module_id=M01` (inventory functionality) separate from `milestone_id=M01` (Phase 1 acceptance). Neither is a PRS identifier.
+
+### 8.1 Proposed application in Step 1.2
+
+- **WP-01 · Source Mapping** reconciles the inventory with the approved Charter before derivation. Check omissions and duplicate obligations, retain conditions and record open decisions.
+- **WP-05 · Quality Review** checks both directions against the same revision, examines the substance of each link and reports the uncovered points, affected groups and blocking decisions.
+- **AC-S1.2-05 · Proposed revision** requires a reviewed derivation for every mandatory point of AC-01–AC-16 and every §10 deliverable. Report uncovered points individually. A tracked gap cannot satisfy the criterion. Check planned links before Owner review and reconcile approved revisions after the decision. Apply the same counting rule to module, capability and scenario reviews.
+
+This refines one of the ten proposed criteria across the existing five work packages. Approval of the Step 1.2 plan, PRS drafting, the Step 1.3 RTM and milestone M01 remain separate decisions.
 
 ## 9. Change control
 
@@ -156,3 +169,4 @@ The Owner accepted the integration evidence and closed Step 1.1 on 2026-12-14. S
 - [Contribution Guidelines](../../CONTRIBUTING.md)
 - [Security Policy](../../SECURITY.md)
 - [Baseline Reconciliation Register](baseline-reconciliation-register.md)
+- [Coverage review procedure](coverage-review.md) and [Charter review points](coverage-inventory.csv)
