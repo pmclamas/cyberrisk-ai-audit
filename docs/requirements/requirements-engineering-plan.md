@@ -7,7 +7,8 @@
 | Date | 2026-12-11 |
 | Project | CyberRisk & AI Audit Intelligence Platform |
 | Owner | Pedro Lamas |
-| Status | Document content Owner-accepted 2026-12-11; repository integration pending |
+| Status | Content accepted and integrated via [PR #12](https://github.com/pmclamas/cyberrisk-ai-audit/pull/12) on 2026-12-11 |
+| Step closure | 2026-12-14 · Owner accepted Step 1.1 with recorded limitations · [Project state](../../PROJECT_STATE.md) |
 | Phase / Step | Phase 1 / Step 1.1 |
 | Reference commit | `23d9e25c63d3b3c69effcfb27f810bc34eed9577` |
 | Repository path | `docs/requirements/requirements-engineering-plan.md` |
@@ -141,7 +142,7 @@ An editorial clarification may use proportionate review, but must not secretly r
 
 Documentation verification shall inspect: document identity/version/status; conformity with Charter v2.1, Roadmap v1.0 and governance policies; taxonomy and ID uniqueness; trace rules; coverage rules; open-decision handling; absence of premature stack decisions; UTF-8/LF, final newline and Markdown integrity; and preservation of historical evidence.
 
-Document content accepted by Owner on 2026-12-11; repository integration and final Step 1.1 closure remain pending. Static checks do not prove product compliance, functional behaviour or host configuration effectiveness.
+The Owner accepted the integration evidence and closed Step 1.1 on 2026-12-14. See the [reconciliation register](baseline-reconciliation-register.md) for the assessment history. Static checks do not prove product compliance, functional behaviour or host configuration effectiveness.
 
 ## 12. References
 

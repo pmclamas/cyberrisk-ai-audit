@@ -6,12 +6,15 @@
 | Version | 1.0 |
 | Date | 2026-12-11 |
 | Owner | Pedro Lamas |
-| Status | RD-001–007 approved; document integration review pending |
+| Status | Roadmap and RD-001–007 approved and integrated on 2026-12-11 via [PR #10](https://github.com/pmclamas/cyberrisk-ai-audit/pull/10) |
+| Status review | 2026-12-14 · [Project state](../../PROJECT_STATE.md) |
 | Scope reference | [Master Project Charter v2.1](master-project-charter.md) |
 
 ## 1. Roadmap baseline
 
-Eleven phases (00–10), with milestone gates M00–M10. Milestone IDs are roadmap identifiers, distinct from the M01–M07 functional module identifiers in the Charter. Phases 01–10 are planned, not implemented. Phase 0 Steps 0.1–0.7 accepted; 0.8 design decisions approved, documentation integration pending; 0.9 final kickoff acceptance pending. Current technical baseline before this change: `158888a1111e514c80721210b0b4244366a9c9dc`, 24 tracked files.
+Eleven phases (00–10), with milestone gates M00–M10. Milestone IDs are roadmap identifiers, distinct from the M01–M07 functional module identifiers in the Charter. The table defines planned dependencies and completion evidence. See [Project state](../../PROJECT_STATE.md) for current progress.
+
+Before [PR #10](https://github.com/pmclamas/cyberrisk-ai-audit/pull/10), the baseline was `158888a1111e514c80721210b0b4244366a9c9dc` (24 tracked files). On 2026-12-11 the Owner accepted M00 at [23d9e25](https://github.com/pmclamas/cyberrisk-ai-audit/commit/23d9e25c63d3b3c69effcfb27f810bc34eed9577), closed Phase 0 with recorded limitations and authorised Phase 1.
 
 | Phase | Workstream | Dependency | Milestone / completion evidence |
 |---|---|---|---|

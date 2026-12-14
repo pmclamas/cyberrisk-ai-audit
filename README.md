@@ -4,11 +4,9 @@ An open-source, evidence-driven platform for cyber risk management, governance, 
 
 ## Project Status
 
-**Development phase:** Phase 0 — Project Foundation & Kickoff
+**Target release:** v1.0.0 (unreleased)
 
-**Target release:** v1.0.0
-
-**Status:** Repository foundation and engineering governance.
+Start with [Project state](PROJECT_STATE.md) for the current phase, last accepted step, supporting evidence and next authorised work.
 
 The platform is under development. The capabilities described below represent the intended product scope and should not be interpreted as implemented or validated functionality.
 
@@ -78,7 +76,7 @@ The platform does not provide legal advice, formal certification or assurance of
 
 ## Documentation
 
-Technical documentation will be maintained within the `docs/` directory as the project evolves.
+The [governance index](docs/governance/README.md) links the approved Charter, roadmap, requirements strategy and engineering policies.
 
 ## Contributing
 
