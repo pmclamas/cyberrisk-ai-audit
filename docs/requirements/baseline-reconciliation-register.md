@@ -6,7 +6,8 @@
 | Version | 1.0 |
 | Date | 2026-12-11 |
 | Owner | Pedro Lamas |
-| Status | Document content Owner-accepted 2026-12-11; repository integration and Step closure pending |
+| Status | Content accepted and integrated via [PR #12](https://github.com/pmclamas/cyberrisk-ai-audit/pull/12) on 2026-12-11 |
+| Step closure | 2026-12-14 · Owner accepted Step 1.1 with recorded limitations · [Project state](../../PROJECT_STATE.md) |
 | Repository | `pmclamas/cyberrisk-ai-audit` |
 | Reference commit | `23d9e25c63d3b3c69effcfb27f810bc34eed9577` |
 | Repository path | `docs/requirements/baseline-reconciliation-register.md` |
@@ -23,6 +24,8 @@ Evidence labels:
 - `OPEN`: validation or decision still pending.
 
 ## 2. Approved operating baseline
+
+Sections 2–6 preserve the pre-integration assessment of 2026-12-11, including the original open actions. See section 7 for subsequent evidence and [Project state](../../PROJECT_STATE.md) for the current handover.
 
 | Item | Effective baseline | Evidence / qualification |
 |---|---|---|
@@ -127,7 +130,7 @@ All repository changes require a GitHub Issue, branch, diff review, appropriate 
 
 ## 7. Step 1.1 validation and acceptance state
 
-| Check | Current outcome |
+| Check | Outcome at content acceptance, before PR #12 |
 |---|---|
 | Pinned documentary references inspected | Completed: Charter, Roadmap, AGENTS, repository governance/security, environment baseline/validation, README, CONTRIBUTING, SECURITY |
 | BR-001–007 dispositions | Approved in principle by Owner, 2026-12-11 |
@@ -136,7 +139,13 @@ All repository changes require a GitHub Issue, branch, diff review, appropriate 
 | Repository integration | NOT_PERFORMED |
 | Step 1.1 final Owner Acceptance | PENDING (post-integration) |
 
-Step 1.1 content accepted by Owner on 2026-12-11; integration validation and formal Step closure remain pending.
+### Follow-up verified on 2026-12-14
+
+- **Integration.** [PR #12](https://github.com/pmclamas/cyberrisk-ai-audit/pull/12) added only REQ-PLAN-001 and REQ-BASE-001 on 2026-12-11. Reviewed head `10b4e876801424643c1fe7d4afc45f01398b0b6a` and [integrated commit 26c7d8c](https://github.com/pmclamas/cyberrisk-ai-audit/commit/26c7d8cf6d56ee71df9809454e36caaedd7b96e0) share tree `0d8a365a3feac9db921b6624f7f5a3941c78919b`.
+- **Owner Acceptance.** On 2026-12-14 the Owner closed Step 1.1 with recorded limitations and authorised Step 1.2 planning. The PRS remains pending.
+- **BR-001–003.** [PR #10](https://github.com/pmclamas/cyberrisk-ai-audit/pull/10) integrated Charter v2.1 and Roadmap v1.0 at [23d9e25](https://github.com/pmclamas/cyberrisk-ai-audit/commit/23d9e25c63d3b3c69effcfb27f810bc34eed9577). The Owner accepted M00 on 2026-12-11. [Issue #13](https://github.com/pmclamas/cyberrisk-ai-audit/issues/13) tracks reconciliation of the current status references.
+- **BR-004.** The PMO Quality & Acceptance Register records [PR #6](https://github.com/pmclamas/cyberrisk-ai-audit/pull/6) integration for AC-074 and final Step 0.5 acceptance for AC-075 on 2026-12-11. The [environment validation matrix](../development/environment-validation.md) preserves the earlier results. No deferred test changes status through this note.
+- **BR-005–007.** Environment and security follow-up, ADR work and D-006 remain outside this correction.
 
 ## 8. References
 

@@ -43,9 +43,11 @@ Identify unresolved issues, deferred work and untested areas.
 
 ## Owner Acceptance
 
-Status: Pending
+Record the Owner’s decision, date, evidence and exact reviewed head SHA. Merge requires explicit approval for that head.
 
-Acceptance evidence:
+### Step handover
+
+For Step closures, follow the checklist in `PROJECT_STATE.md`. Record the merged commit, verification results and separate final Owner decision in the project records. Reconcile the next authorised action with the PMO.
 
 ## Merge Strategy
 

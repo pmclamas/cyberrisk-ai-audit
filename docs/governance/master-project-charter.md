@@ -6,7 +6,8 @@
 | Version | 2.1 |
 | Date | 2026-12-11 |
 | Owner | Pedro Lamas |
-| Status | Approved scope and roadmap decisions; document integration review pending |
+| Status | Approved by the Owner and integrated on 2026-12-11 via [PR #10](https://github.com/pmclamas/cyberrisk-ai-audit/pull/10) |
+| Status review | 2026-12-14 · [Project state](../../PROJECT_STATE.md) |
 | Target release | v1.0.0 |
 | Predecessor | Master Project Charter v2.0-draft, 2026-12-01 |
 | Reference organisation | Meridian Healthcare Group (MHG), fictional |
