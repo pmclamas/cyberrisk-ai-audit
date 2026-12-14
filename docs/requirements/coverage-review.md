@@ -23,6 +23,19 @@ A single requirement may support several views. For example, PDF export appears 
 - Keep the §4 third-party assessment limited to S02 and S03. Keep AI-002 workflow design D-006 pending. Interpret S03 evaluation within the synthetic administrative boundary and exclude clinical execution. Candidate checks, technologies and schema entities remain options. AC-14 keeps its named references unless change control approves a substitution.
 - Distinguish source conditions from product choices. Trace exclusions to constraints, historical source references to revalidation obligations and later decisions to their planned review. Use §§12–14 and the Roadmap for authority and timing. Review approved decisions and additional sources separately under [the plan](requirements-engineering-plan.md). The inventory covers Charter product scope only.
 
+### AC-04 boundary for Owner review
+
+The following cases isolate the relationship count. Assume valid source and version data and that repeated copies of one pair are counted once. This is a proposed interpretation to confirm before writing product acceptance tests.
+
+| Input | Minimum of 100 distinct pairs | Exactly 100 distinct pairs |
+|---|---|---|
+| 99 distinct | Below threshold | Below threshold |
+| 100 distinct | Meets count | Meets count |
+| 101 distinct | Meets count | Above target |
+| 99 distinct plus one duplicate | Below threshold | Below threshold |
+
+A minimum allows additional valid mappings. Confirm the comparator, identity of a distinct pair and treatment of versions under change control. No row establishes overall AC-04 satisfaction.
+
 ## 2. Review individual links
 
 1. Reconcile all source clauses in both directions. Check for omissions, reduced thresholds, lost exclusions and accidental additions. If a point contains several conditions, verify **all** of them. Split a point under review if independent checks are needed. Agree the inventory revision before evaluating a PRS extract.
@@ -83,5 +96,7 @@ Use non-empty, trimmed strings for record fields. Preserve exact identifiers. A 
 | `0` · `LINKS_COMPLETE` | All expected points have eligible approved links in the submitted data and there are no active orphans. Human review remains necessary. |
 | `1` · `LINKS_INCOMPLETE` | Inspect unmapped points, partial or pending links, proposals, open gaps and unlinked records. |
 | `2` | Invalid arguments, unreadable or malformed input, unknown references, duplicates or stale digests. Correct the input before interpreting coverage. |
+
+For each point without an eligible approved link, the report shows one state in this order. An `OPEN_GAP` overrides all links. Then `PROPOSED_ONLY` indicates full planned coverage, `PARTIAL` a reviewed but incomplete link, `PENDING_REVIEW` a link awaiting review, `INACTIVE_ONLY` a link only to excluded records and `UNMAPPED` no link. Inspect the underlying records for concurrent causes.
 
 The [validator](../../scripts/validation/check_requirements_coverage.py) pins both source files independently of any mapping export. A hash detects changed bytes, including editorial edits. It cannot certify the original decomposition. On a source change, compare revisions, retain stable keys, document splits and retirements, review the inventory diff with the Owner, then refresh the pins and [regression tests](../../scripts/validation/test_requirements_coverage.py) in the same controlled change. Reassess affected mappings. Never regenerate the denominator from observed links.

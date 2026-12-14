@@ -127,7 +127,16 @@ class CoverageTests(unittest.TestCase):
                 self.pdf.update(extent=extent, review_ref=ref)
                 code, output = self.run_review()
                 self.assertEqual(code, 1)
-                self.assertIn("NO_ELIGIBLE_FULL_LINK AC-14/pdf", output)
+                state = "PARTIAL" if extent == "Partial" else "PENDING_REVIEW"
+                self.assertIn(f"{state} AC-14/pdf", output)
+
+    def test_multiple_partial_links_cannot_hide_missing_full_link(self):
+        self.pdf["extent"] = "Partial"
+        self.links.append(dict(self.pdf, requirement_id=self.links[0]["requirement_id"]))
+        code, output = self.run_review()
+        self.assertEqual(code, 1)
+        self.assertIn("PARTIAL AC-14/pdf", output)
+        self.assertIn("AC-14 6/7", output)
 
     def test_proposal_separate_from_approval(self):
         self.req.update(status="Proposed", review_record="Pending")
@@ -142,6 +151,7 @@ class CoverageTests(unittest.TestCase):
             code, output = self.run_review()
             self.assertEqual(code, 1)
             self.assertIn("points planned 77/78, approved links 77/78", output)
+            self.assertIn("INACTIVE_ONLY AC-14/pdf", output)
 
     def test_later_state_still_needs_approval(self):
         for status in check.APPROVED:

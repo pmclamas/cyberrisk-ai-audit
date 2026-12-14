@@ -120,6 +120,7 @@ def assess(groups, catalog_bytes, review_bytes):
         gaps.add(point)
 
     pairs, referenced, planned, approved = set(), set(), set(), set()
+    partial, awaiting = set(), set()
     for link in records(review["links"], "point_id requirement_id extent review_ref", "links"):
         point, key = link["point_id"], link["requirement_id"]
         if point not in expected or key not in catalog or (point, key) in pairs:
@@ -128,8 +129,13 @@ def assess(groups, catalog_bytes, review_bytes):
             raise ValueError(f"Unknown extent for {point}")
         pairs.add((point, key))
         referenced.add(point)
-        if (point in gaps or catalog[key] in INACTIVE or link["extent"] != "Full"
-                or pending(link["review_ref"])):
+        if point in gaps or catalog[key] in INACTIVE:
+            continue
+        if link["extent"] == "Pending" or pending(link["review_ref"]):
+            awaiting.add(point)
+            continue
+        if link["extent"] == "Partial":
+            partial.add(point)
             continue
         planned.add(point)
         if catalog[key] in APPROVED:
@@ -137,11 +143,11 @@ def assess(groups, catalog_bytes, review_bytes):
 
     active = {key for key, status in catalog.items() if status not in INACTIVE}
     orphans = active - {key for _, key in pairs}
-    return referenced, planned, approved, gaps, orphans
+    return referenced, planned, approved, gaps, orphans, partial, awaiting
 
 
 def report(groups, result):
-    referenced, planned, approved, gaps, orphans = result
+    referenced, planned, approved, gaps, orphans, partial, awaiting = result
     for family in dict.fromkeys(group.partition("-")[0] for group in groups):
         members = {g: pts for g, pts in groups.items() if g.startswith(family + "-")}
         present = sum(bool(pts & referenced) for pts in members.values())
@@ -159,8 +165,12 @@ def report(groups, result):
                     state = "OPEN_GAP"
                 elif point in planned:
                     state = "PROPOSED_ONLY"
+                elif point in partial:
+                    state = "PARTIAL"
+                elif point in awaiting:
+                    state = "PENDING_REVIEW"
                 elif point in referenced:
-                    state = "NO_ELIGIBLE_FULL_LINK"
+                    state = "INACTIVE_ONLY"
                 else:
                     state = "UNMAPPED"
                 print(f"    {state} {point}")
