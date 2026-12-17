@@ -1,6 +1,6 @@
 # Reviewing requirements coverage
 
-**Proposed procedure for REQ-PLAN-001 v1.1** · 2026-12-14 · [Finding 02](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) · Owner review pending
+**Coverage procedure for REQ-PLAN-001 v1.1** · Owner approved and integrated on 2026-12-14 · [Finding 02](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) · [PR #16](https://github.com/pmclamas/cyberrisk-ai-audit/pull/16) · [4f0ca60](https://github.com/pmclamas/cyberrisk-ai-audit/commit/4f0ca604a81de4770c7e5d7f33ff7d0cacc1c26b)
 
 A gate can be referenced while one of its obligations has no requirement. A deliverable can disappear even when every gate has a link. Use this review to locate omissions during PRS derivation and again when reconciling the RTM. **Actual PRS coverage is unassessed.** The checks currently use synthetic records.
 

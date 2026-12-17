@@ -1,0 +1,94 @@
+{
+  "context": {
+    "simulation_flag": true,
+    "dataset_version": "s01-review-v1",
+    "source_type": "synthetic IAM policy export",
+    "process": "EHR administration",
+    "asset": "MHG-EHR-LAB",
+    "account": "MHG-ADM-01",
+    "role": "privileged interactive administrator",
+    "policy": "LAB-MFA-v1",
+    "control_id": "C1",
+    "test_id": "T1"
+  },
+  "initial": {
+    "snapshot": {
+      "audit_run_id": "R1",
+      "evidence_id": "E1",
+      "collected_at": "2026-12-01T09:00:00Z",
+      "asset": "MHG-EHR-LAB",
+      "account": "MHG-ADM-01",
+      "policy": "LAB-MFA-v1",
+      "control_id": "C1",
+      "test_id": "T1",
+      "mfa_enforced": false
+    },
+    "sha256": "882a1bfd69a3c016178384633fe020b8c4c636ea7a92bbeac0fe9ec913da8f57",
+    "expected_check": "fail"
+  },
+  "alternative": {
+    "snapshot": {
+      "audit_run_id": "R0",
+      "evidence_id": "E0",
+      "collected_at": "2026-12-01T09:00:00Z",
+      "asset": "MHG-EHR-LAB",
+      "account": "MHG-ADM-01",
+      "policy": "LAB-MFA-v1",
+      "control_id": "C1",
+      "test_id": "T1"
+    },
+    "sha256": "1ce218d88ca74762edde743238ca5fa3366a0db332ac8b4f87908ecd21ac3e06",
+    "expected_check": "not_run"
+  },
+  "finding": {
+    "id": "F1",
+    "control_id": "C1",
+    "evidence_id": "E1",
+    "review": "confirmed"
+  },
+  "risk": {
+    "id": "K1",
+    "finding": "F1",
+    "impacts": [
+      "confidentiality",
+      "integrity",
+      "continuity"
+    ]
+  },
+  "treatment": {
+    "id": "A1",
+    "risk": "K1",
+    "decision": "mitigate",
+    "owner": "Simulated IAM lead",
+    "due": "2026-12-03",
+    "changed_at": "2026-12-01T10:00:00Z"
+  },
+  "retest": {
+    "snapshot": {
+      "audit_run_id": "R2",
+      "evidence_id": "E2",
+      "collected_at": "2026-12-01T11:00:00Z",
+      "asset": "MHG-EHR-LAB",
+      "account": "MHG-ADM-01",
+      "policy": "LAB-MFA-v1",
+      "control_id": "C1",
+      "test_id": "T1",
+      "mfa_enforced": true,
+      "retest_of": "A1"
+    },
+    "sha256": "1f145893c490244c5794578dc1edd3124b98dfcaa0de32b8747f6a52b4e2337c",
+    "expected_check": "pass"
+  },
+  "report": {
+    "id": "P1",
+    "simulation_flag": true,
+    "finding": "F1",
+    "action": "A1",
+    "retest_evidence": "E2",
+    "reviewer": "Simulated internal auditor",
+    "reviewed_at": "2026-12-01T11:30:00Z",
+    "decision": "close action",
+    "requirement_assessment": "not_assessed",
+    "risk_reassessment": "pending"
+  }
+}

@@ -3,15 +3,15 @@
 | Attribute | Value |
 |---|---|
 | Document ID | REQ-PLAN-001 |
-| Version | 1.1 proposed · product target V1.0 unchanged |
+| Version | 1.1 · product target V1.0 unchanged |
 | Date | 2026-12-14 |
 | Project | CyberRisk & AI Audit Intelligence Platform |
 | Owner | Pedro Lamas |
-| Status | Proposed amendment for [Finding 02 · Issue #15](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) · Owner review pending |
-| Accepted revision | [v1.0 at the review base](https://github.com/pmclamas/cyberrisk-ai-audit/blob/a32aae18657e5de07df73aee56c03523298f7815/docs/requirements/requirements-engineering-plan.md) · accepted and integrated via [PR #12](https://github.com/pmclamas/cyberrisk-ai-audit/pull/12) on 2026-12-11 |
+| Status | Owner approved and integrated on 2026-12-14 for [Finding 02 · Issue #15](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) · [PR #16](https://github.com/pmclamas/cyberrisk-ai-audit/pull/16) · [4f0ca60](https://github.com/pmclamas/cyberrisk-ai-audit/commit/4f0ca604a81de4770c7e5d7f33ff7d0cacc1c26b) |
+| Prior accepted revision | [v1.0 at the review base](https://github.com/pmclamas/cyberrisk-ai-audit/blob/a32aae18657e5de07df73aee56c03523298f7815/docs/requirements/requirements-engineering-plan.md) · accepted and integrated via [PR #12](https://github.com/pmclamas/cyberrisk-ai-audit/pull/12) on 2026-12-11 |
 | Amendment base | `a32aae18657e5de07df73aee56c03523298f7815` |
 | Step closure | 2026-12-14 · Owner accepted Step 1.1 with recorded limitations · [Project state](../../PROJECT_STATE.md) |
-| Phase / Step | Phase 1 / Step 1.1 method · proposed refinement during Step 1.2 planning |
+| Phase / Step | Phase 1 / Step 1.1 method · coverage refinement integrated during Step 1.2 planning |
 | Step 1.1 reference commit | `23d9e25c63d3b3c69effcfb27f810bc34eed9577` |
 | Repository path | `docs/requirements/requirements-engineering-plan.md` |
 
