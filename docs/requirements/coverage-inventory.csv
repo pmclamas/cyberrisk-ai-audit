@@ -9,7 +9,7 @@ AC-03/controls,11,At least 50 distinct controls
 AC-03/ai,11,Include 10 AI controls within the total
 AC-04/outcomes,11,At least 30 distinct UCF requirements or outcomes
 AC-04/ai,11,Include 10 AI requirements or outcomes within that total
-AC-04/mappings,11,100 UCF requirement–control relationships (confirm counting and boundary rules before acceptance)
+AC-04/mappings,11,At least 100 distinct valid UCF requirement/outcome–control pairs in the evaluated baseline; duplicates and historical versions of the same logical pair do not increase the count (Owner decision 2026-12-21)
 AC-04/source,11,Each relationship identifies its source
 AC-04/version,11,Each relationship identifies its source version
 AC-05/actions,11,At least 15 treatment actions
@@ -224,7 +224,7 @@ SCN-S01/evidence,4,Produce configuration evidence
 SCN-S01/findings,4,Record access control findings
 SCN-S01/risks,4,"Assess confidentiality, integrity and continuity impacts separately"
 SCN-S01/mapping,4,Map findings to controls
-SCN-S01/treatment,4,Remediate control failures
+SCN-S01/treatment,4,Demonstrate remediation in S01 while preserving the M05 treatment choices; do not require mitigation for every confirmed control failure
 SCN-S01/retest,4,Retest controls
 SCN-S01/causality,4,Require explicit causality for financial effects
 SCN-S01/compromise,4,Do not infer a real compromise from control failure
@@ -248,14 +248,15 @@ SCN-S02/costs-scenarios,4,Model cost scenarios
 SCN-S02/treatment,4,Record treatment
 SCN-S02/clinical,4,Do not monetise clinical harm or patient lives
 SCN-S02/suppliers,4,Include clinical software and cloud or backup suppliers in the limited third-party assessment
-SCN-S03/screen-001,4,Screen AI-001 Medical Imaging AI
-SCN-S03/screen-003,4,Screen AI-003 Demand Forecasting AI
+SCN-S02/third-party-boundary,4,Keep the limited third-party risk assessment transversal to S02 and S03; do not add a fourth deep audit scenario
+SCN-S03/screen-001,4,Screen AI-001 Medical Imaging AI only; no deep assessment of AI-001
+SCN-S03/screen-003,4,Screen AI-003 Demand Forecasting AI only; no deep assessment of AI-003
 SCN-S03/deep-002,4,Assess AI-002 Generative Documentation Assistant in depth
-SCN-S03/purpose,4,Separate intended purposes by workflow
-SCN-S03/flows,4,Separate data flows by workflow
-SCN-S03/controls,4,Separate controls by workflow
-SCN-S03/risk,4,Separate risks by workflow
-SCN-S03/applicability,4,Separate regulatory applicability by workflow
+SCN-S03/purpose,4,Separate intended purposes by workflow; the proposed two-workflow design D-006 remains pending
+SCN-S03/flows,4,Separate data flows by workflow; the proposed two-workflow design D-006 remains pending
+SCN-S03/controls,4,Separate controls by workflow; the proposed two-workflow design D-006 remains pending
+SCN-S03/risk,4,Separate risks by workflow; the proposed two-workflow design D-006 remains pending
+SCN-S03/applicability,4,Separate regulatory applicability by workflow; the proposed two-workflow design D-006 remains pending
 SCN-S03/injection,4,Assess prompt injection within the approved synthetic evaluation boundary
 SCN-S03/classification,4,Assess classification contamination within the approved boundary
 SCN-S03/leakage,4,Assess synthetic-data leakage
@@ -385,7 +386,7 @@ RULE-SOURCES/iso-health,8,Include ISO 27799
 RULE-SOURCES/iso-ai,8,Include ISO/IEC 42001 and 23894
 RULE-SOURCES/iso-continuity,8,Include ISO 22301
 RULE-SOURCES/dora,8,Keep the DORA resilience benchmark separate
-RULE-SOURCES/currency,8,"Revalidate primary sources, editions, dates, exceptions and applicability in Phase 2 and before release"
+RULE-SOURCES/currency,8,"Revalidate primary sources, editions, dates, exceptions, transitional regimes and concrete applicability in Phase 2 and before release"
 RULE-SOURCES/register,8,Maintain versioned source records
 RULE-SOURCES/licensing,8,Use legitimately accessible ISO content without unauthorised reproduction
 RULE-SOURCES/soa,8,Limit the illustrative SoA to selected controls

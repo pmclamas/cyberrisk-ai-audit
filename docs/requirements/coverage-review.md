@@ -2,6 +2,8 @@
 
 **Coverage procedure for REQ-PLAN-001 v1.1** · Owner approved and integrated on 2026-12-14 · [Finding 02](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) · [PR #16](https://github.com/pmclamas/cyberrisk-ai-audit/pull/16) · [4f0ca60](https://github.com/pmclamas/cyberrisk-ai-audit/commit/4f0ca604a81de4770c7e5d7f33ff7d0cacc1c26b)
 
+**WP-01 amendment draft · 2026-12-21.** The Owner approved the AC-04 interpretation and SM-002–006 dispositions in the Intermediate Owner Review. The exact inventory change and documentary integration remain subject to separate review and authorisation. See the [source mapping review](source-mapping-review.md).
+
 A gate can be referenced while one of its obligations has no requirement. A deliverable can disappear even when every gate has a link. Use this review to locate omissions during PRS derivation and again when reconciling the RTM. **Actual PRS coverage is unassessed.** The checks currently use synthetic records.
 
 ## 1. Establish what must be traced
@@ -14,27 +16,30 @@ Review the [inventory](coverage-inventory.csv) against [GOV-CHARTER-001 v2.1](..
 | `DEL` | §10 | 4 | 52 | Deliverables and their components, including items outside numbered gates |
 | `MOD` | §3 | 7 | 41 | Responsibilities of M01–M07 |
 | `CAP` | §3 | 7 | 39 | Shared capabilities |
-| `SCN` | §4 | 3 | 61 | Inputs, boundaries and outputs of S01–S03 |
+| `SCN` | §4 | 3 | 62 | Inputs, boundaries and outputs of S01–S03 |
 | `RULE` | §§1–2, 5–9, 11 | 10 | 131 | Cross-cutting constraints, context, qualifiers and exclusions |
 
 A single requirement may support several views. For example, PDF export appears in both M06 and AC-14. Review each occurrence against its own source. Never sum views into a product coverage percentage. The 52 deliverable points can be satisfied by combined artefacts where the Charter groups them. They do not prescribe 52 documents.
 
-- Preserve quantities, units, relationships and populations. AI subsets count inside their totals. AC-04 concerns UCF requirements or outcomes and requirement–control relationships. Counting PRS records or engineering links cannot establish AC-04. Preserve the wording “100” and confirm its boundary and duplicate-counting rules with the Owner before defining product tests for 99, 100, 101 and duplicate pairs.
-- Keep the §4 third-party assessment limited to S02 and S03. Keep AI-002 workflow design D-006 pending. Interpret S03 evaluation within the synthetic administrative boundary and exclude clinical execution. Candidate checks, technologies and schema entities remain options. AC-14 keeps its named references unless change control approves a substitution.
+- Preserve quantities, units, relationships and populations. AI subsets count inside their totals. AC-04 concerns UCF requirements or outcomes and requirement–control relationships. Counting PRS records or engineering links cannot establish AC-04. The Owner confirmed on 2026-12-21 that “100” means a minimum of 100 distinct valid UCF requirement/outcome–control pairs in the evaluated baseline. Duplicate records and historical versions of the same logical pair do not increase the count. Retain source and version evidence; later data and methodology design must establish the detailed validity and identity rules.
+- Keep the §4 third-party assessment limited and transversal to S02 and S03; no fourth deep scenario. Screen AI-001 and AI-003 only. Keep AI-002 workflow design D-006 pending; workflow-level assessment is still required without assuming approval of the inherited two-workflow proposal. Interpret S03 evaluation within the synthetic administrative boundary and exclude clinical execution. Candidate checks, technologies and schema entities remain options. AC-14 keeps its named references unless change control approves a substitution.
 - Distinguish source conditions from product choices. Trace exclusions to constraints, historical source references to revalidation obligations and later decisions to their planned review. Use §§12–14 and the Roadmap for authority and timing. Review approved decisions and additional sources separately under [the plan](requirements-engineering-plan.md). The inventory covers Charter product scope only.
 
-### AC-04 boundary for Owner review
+### AC-04 counting decision — Owner approved 2026-12-21
 
-The following cases isolate the relationship count. Assume valid source and version data and that repeated copies of one pair are counted once. This is a proposed interpretation to confirm before writing product acceptance tests.
+The source wording in Charter §11 is unchanged. The Intermediate Owner Review establishes a minimum of 100 distinct valid logical UCF requirement/outcome–control pairs in the evaluated baseline. A pair refers to the same requirement/outcome identity and control identity regardless of repeated or historical versions; retain source and version provenance and history separately. The physical identity representation, version-resolution policy and detailed mapping-validity rules remain design/methodology work. These examples assume valid source and version data except where explicitly noted.
 
-| Input | Minimum of 100 distinct pairs | Exactly 100 distinct pairs |
-|---|---|---|
-| 99 distinct | Below threshold | Below threshold |
-| 100 distinct | Meets count | Meets count |
-| 101 distinct | Meets count | Above target |
-| 99 distinct plus one duplicate | Below threshold | Below threshold |
+| Input | Expected count outcome |
+|---|---|
+| 99 distinct valid pairs | Below threshold |
+| 100 distinct valid pairs | Meets count |
+| 101 distinct valid pairs | Meets count |
+| 99 distinct valid pairs plus one duplicate | Below threshold |
+| 99 distinct valid pairs plus a historical version of one pair | Below threshold |
+| 99 distinct valid pairs plus an invalid relationship | Below threshold |
+| 100 distinct valid pairs plus duplicate or historical records | Meets count; count remains 100 |
 
-A minimum allows additional valid mappings. Confirm the comparator, identity of a distinct pair and treatment of versions under change control. No row establishes overall AC-04 satisfaction.
+These are documentary acceptance examples for the future product, not executed product tests. No row establishes overall AC-04 satisfaction: the requirements/outcomes and AI subset targets and source/version evidence also apply. The previous exactly-100 alternative is not the selected interpretation. See the [source mapping review](source-mapping-review.md) for the dated decision and inventory diff.
 
 ## 2. Review individual links
 
@@ -60,6 +65,7 @@ Inventory mode checks the pinned SHA-256 digests of the Charter and inventory, l
 | Omit PDF in AC-14 | 16/16 | 15/16 | AC-14 has 6/7 points |
 | Retain only FastAPI in AC-14 | 16/16 | 15/16 | AC-14 has 1/7 points |
 | Remove the third-party assessment, illustrative SoA and Financial Assumptions Register | 16/16 | 16/16 | Two §10 groups remain incomplete |
+| Remove the fourth-scenario exclusion | 16/16 | 16/16 | S02 group remains incomplete |
 | Remove each point separately | Varies | Varies | Every omission must block completion |
 
 ### Future review inputs
