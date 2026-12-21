@@ -1,12 +1,12 @@
 # CyberRisk & AI Audit Intelligence Platform — Project state
 
-**Handover date** 2026-12-17 · **Owner** Pedro Lamas · **Target** v1.0.0 (unreleased)
+**Handover date** 2026-12-21 · **Owner** Pedro Lamas · **Target** v1.0.0 (unreleased)
 
 ## Resume here
 
 **Phase 1 — Requirements & System Architecture** is in progress. The next milestone is **M01**. The Owner closed **Step 1.1** with recorded limitations on 2026-12-14.
 
-**Step 1.2 — Product Requirements Specification (PRS)** is at the planning stage. Review the proposed objectives, methodology and acceptance criteria with the Owner before drafting the PRS. The five work packages and ten criteria remain proposals. No PRS, traceability matrix, definitive architecture or runtime stack has been approved.
+**Step 1.2 — Product Requirements Specification (PRS)** is open. On 2026-12-21 the Owner approved Execution Plan Revision 1.1, WP-01–05 and AC-S1.2-01–10, then authorised WP-01. The Intermediate Owner Review approved the AC-04 counting interpretation and SM-002–006 dispositions. Review the [WP-01 source mapping record](docs/requirements/source-mapping-review.md) and its integration and acceptance evidence before starting WP-02. No PRS, traceability matrix, definitive architecture or runtime stack has been approved.
 
 [Finding 03 · Issue #17](https://github.com/pmclamas/cyberrisk-ai-audit/issues/17) addresses late rework. Use the [S01 walkthrough](docs/requirements/s01-early-validation.md) to review how a failed MFA check, an evidence gap and a retest would appear in an audit report. Check the issue for the review decision. The example uses one synthetic account. M06 remains the first complete product demonstration.
 
@@ -21,7 +21,7 @@ Meridian Healthcare Group is fictional. Only synthetic data is in scope. Product
 
 [Finding 01 · Issue #13](https://github.com/pmclamas/cyberrisk-ai-audit/issues/13) closed on 2026-12-14 after Owner acceptance, [PR #14](https://github.com/pmclamas/cyberrisk-ai-audit/pull/14) and post-merge verification at [a32aae1](https://github.com/pmclamas/cyberrisk-ai-audit/commit/a32aae18657e5de07df73aee56c03523298f7815). Repeat the handover check at each Step closure.
 
-[Finding 02 · Issue #15](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) closed on 2026-12-14 after Owner acceptance and post-merge verification of [PR #16](https://github.com/pmclamas/cyberrisk-ai-audit/pull/16) · [4f0ca60](https://github.com/pmclamas/cyberrisk-ai-audit/commit/4f0ca604a81de4770c7e5d7f33ff7d0cacc1c26b). REQ-PLAN-001 v1.1 and the [coverage procedure](docs/requirements/coverage-review.md) now distinguish individual obligations from gate references. PRS coverage remains unassessed. The AC-04 relationship count and duplicate handling still need an Owner decision.
+[Finding 02 · Issue #15](https://github.com/pmclamas/cyberrisk-ai-audit/issues/15) closed on 2026-12-14 after Owner acceptance and post-merge verification of [PR #16](https://github.com/pmclamas/cyberrisk-ai-audit/pull/16) · [4f0ca60](https://github.com/pmclamas/cyberrisk-ai-audit/commit/4f0ca604a81de4770c7e5d7f33ff7d0cacc1c26b). REQ-PLAN-001 v1.1 and the [coverage procedure](docs/requirements/coverage-review.md) now distinguish individual obligations from gate references. PRS coverage remains unassessed. The AC-04 relationship count and duplicate handling received an Owner decision on 2026-12-21; see the [WP-01 source mapping review](docs/requirements/source-mapping-review.md).
 
 The commits identify the accepted work. For the latest repository revision, check [main](https://github.com/pmclamas/cyberrisk-ai-audit/tree/main). The PMO Quality & Acceptance Register records the separate Owner decisions.
 

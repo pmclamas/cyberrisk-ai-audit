@@ -60,7 +60,7 @@ class CoverageTests(unittest.TestCase):
         self.catalog[:] = [row for row in self.catalog if row["requirement_id"] not in keys]
 
     def test_inventory_views(self):
-        sizes = {"AC": 78, "DEL": 52, "MOD": 41, "CAP": 39, "SCN": 61, "RULE": 131}
+        sizes = {"AC": 78, "DEL": 52, "MOD": 41, "CAP": 39, "SCN": 62, "RULE": 131}
         for family, count in sizes.items():
             self.assertEqual(sum(len(v) for k, v in self.groups.items() if k.startswith(family + "-")), count)
         self.assertEqual(self.groups["AC-14"], {"AC-14/" + name for name in
@@ -96,6 +96,16 @@ class CoverageTests(unittest.TestCase):
         self.assertIn("AC groups referenced 16/16, complete 16/16", output)
         self.assertIn("DEL groups referenced 4/4, complete 2/4", output)
         self.assertIn("UNMAPPED DEL-GRC/third-party", output)
+
+    def test_third_party_boundary_is_independent_of_gate_links(self):
+        point = "SCN-S02/third-party-boundary"
+        self.assertIn(point, self.groups["SCN-S02"])
+        self.omit({point})
+        code, output = self.run_review()
+        self.assertEqual(code, 1)
+        self.assertIn("AC groups referenced 16/16, complete 16/16", output)
+        self.assertIn("SCN groups referenced 3/3, complete 2/3", output)
+        self.assertIn("UNMAPPED " + point, output)
 
     def test_each_single_omission_blocks_completion(self):
         # Remove both records so no orphan or stale digest can explain the failure.
