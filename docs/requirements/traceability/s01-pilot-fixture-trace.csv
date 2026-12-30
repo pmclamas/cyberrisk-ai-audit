@@ -1,0 +1,18 @@
+branch,from_sample_id,relation,to_sample_id,from_json_pointer,to_json_pointer,dataset_version,classification,product_execution,fixture_sha256
+main,R1,snapshot contains,E1,/initial/snapshot/audit_run_id,/initial/snapshot/evidence_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,R1,sampled test,T1,/initial/snapshot/audit_run_id,/initial/snapshot/test_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,R1,sampled control,C1,/initial/snapshot/audit_run_id,/initial/snapshot/control_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,F1,finding control,C1,/finding/id,/finding/control_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,F1,finding evidence,E1,/finding/id,/finding/evidence_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,K1,risk finding,F1,/risk/id,/risk/finding,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,A1,treatment risk,K1,/treatment/id,/treatment/risk,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,R2,retest of,A1,/retest/snapshot/audit_run_id,/retest/snapshot/retest_of,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,R2,snapshot contains,E2,/retest/snapshot/audit_run_id,/retest/snapshot/evidence_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,R2,sampled test,T1,/retest/snapshot/audit_run_id,/retest/snapshot/test_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,R2,sampled control,C1,/retest/snapshot/audit_run_id,/retest/snapshot/control_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,P1,report finding,F1,/report/id,/report/finding,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,P1,report action,A1,/report/id,/report/action,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+main,P1,report retest evidence,E2,/report/id,/report/retest_evidence,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+alternative,R0,snapshot contains,E0,/alternative/snapshot/audit_run_id,/alternative/snapshot/evidence_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+alternative,R0,sampled test,T1,/alternative/snapshot/audit_run_id,/alternative/snapshot/test_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff
+alternative,R0,sampled control,C1,/alternative/snapshot/audit_run_id,/alternative/snapshot/control_id,s01-review-v1,DOCUMENTARY_SAMPLE_ONLY,NOT_TESTED,f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff

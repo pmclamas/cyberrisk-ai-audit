@@ -1,0 +1,10 @@
+{
+  "path": "docs/requirements/examples/s01-mfa.json",
+  "repository": "pmclamas/cyberrisk-ai-audit",
+  "commit": "01141ad679a2f6f258f85cc2b6b86fd635d714d7",
+  "git_blob_sha1": "39779daade6b650aad40fa16209e0e30b1f4ae42",
+  "sha256": "f234164b18665aec974ec424fce3f6ac2347081163c557d69e89e742743258ff",
+  "size_bytes": 2408,
+  "verification": "Independent GitHub exact-ref file retrieval, verified against local bytes and computed Git blob identity on 2026-12-30.",
+  "classification": "Supplementary documentary fixture input; not in the accepted WP01 42-file manifest. Manifest unchanged. No product execution."
+}
