@@ -1,0 +1,351 @@
+{
+  "document_id": "REQ-RTM-001",
+  "checkpoint": "S1.3-WP01",
+  "date": "2026-12-30",
+  "status": "CANDIDATE_OWNER_REVIEW",
+  "repository": "https://github.com/pmclamas/cyberrisk-ai-audit",
+  "commit": "01141ad679a2f6f258f85cc2b6b86fd635d714d7",
+  "main_observed": "01141ad679a2f6f258f85cc2b6b86fd635d714d7",
+  "pr": 30,
+  "issue": 29,
+  "issue_status": "closed/completed",
+  "scope": "42 selected inputs independently compared with pinned GitHub blob identifiers; scoped local replay, not full checkout or independent human review",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "7c7ccdebcbe23c0cf9b1e69e585f1fd39b9469e91891410c332505f91f065715",
+      "git_blob_sha": "f1b04ac39c827b58949407ea517ec1bbafb8285a",
+      "size": 6665,
+      "remote_blob_sha": "f1b04ac39c827b58949407ea517ec1bbafb8285a",
+      "ok": true
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "be5021cc6e2a3adcd7dde7b7b83b9019ffa0cf5c0151bf7fbfc28d371a72c8dd",
+      "git_blob_sha": "d45e970ad81ce6c0a4a44a89b4ca2290e6634865",
+      "size": 5811,
+      "remote_blob_sha": "d45e970ad81ce6c0a4a44a89b4ca2290e6634865",
+      "ok": true
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "sha256": "aab6049339b787f6514629cbb54ec5540dddb92d443e71ef78b66b3cc490c8d0",
+      "git_blob_sha": "211075dab3dd59341fef7104a3c297deb3d01a3b",
+      "size": 9316,
+      "remote_blob_sha": "211075dab3dd59341fef7104a3c297deb3d01a3b",
+      "ok": true
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "fe5cbc26bfb1e4a44e2ed7b8f2cecf65d6ac87762cfef5bdfd36458e8a5cb838",
+      "git_blob_sha": "76f369c3e6c6d0f51ac46f9b378d03051ea075ac",
+      "size": 4368,
+      "remote_blob_sha": "76f369c3e6c6d0f51ac46f9b378d03051ea075ac",
+      "ok": true
+    },
+    {
+      "path": "docs/development/environment-baseline.md",
+      "sha256": "6409e553a01797279df72310e0cbdb307bde377f7c3da9c5113b182c6efbdd43",
+      "git_blob_sha": "8e078a58355b5dcf2bb098e10af1b96656b1b9de",
+      "size": 6598,
+      "remote_blob_sha": "8e078a58355b5dcf2bb098e10af1b96656b1b9de",
+      "ok": true
+    },
+    {
+      "path": "docs/development/environment-validation.md",
+      "sha256": "07cf7e33c5f0747335c8afe6ab557c1833408ce981b2c31cc48669b5bbe9ed80",
+      "git_blob_sha": "7c72422e912e5d993b7cc6abd3359f4a3f96568b",
+      "size": 7327,
+      "remote_blob_sha": "7c72422e912e5d993b7cc6abd3359f4a3f96568b",
+      "ok": true
+    },
+    {
+      "path": "docs/governance/development-roadmap.md",
+      "sha256": "32507748344bb9066abcdf2c6a701a3dc9c3f7a9055ec31a8cbd25d70a92fcdd",
+      "git_blob_sha": "08b9ba0044635f82d7e38e8a7d36ad319d59f90c",
+      "size": 6961,
+      "remote_blob_sha": "08b9ba0044635f82d7e38e8a7d36ad319d59f90c",
+      "ok": true
+    },
+    {
+      "path": "docs/governance/master-project-charter.md",
+      "sha256": "d3b2c3d3be639c61b63f097405a591ae29f80dce09e2e36f9f60f2daf85f2307",
+      "git_blob_sha": "c02fba22acb8eb70fb46c907e40c9581e27049f1",
+      "size": 22766,
+      "remote_blob_sha": "c02fba22acb8eb70fb46c907e40c9581e27049f1",
+      "ok": true
+    },
+    {
+      "path": "docs/governance/repository-governance.md",
+      "sha256": "e774e6a7a74ec208afe8f48457e219215e7d5c6b64f776b40ab0f0144da4e592",
+      "git_blob_sha": "c5efc3197611265013c4a249f02efbcae86e63e7",
+      "size": 5028,
+      "remote_blob_sha": "c5efc3197611265013c4a249f02efbcae86e63e7",
+      "ok": true
+    },
+    {
+      "path": "docs/governance/repository-security-baseline.md",
+      "sha256": "d6bd6e3f8716f00c2eb8f7f9fc0836c594988dfa1aa29f553958981a5d964e3e",
+      "git_blob_sha": "20eefd8663eea6130de4efc80273a888f31b5b9c",
+      "size": 6446,
+      "remote_blob_sha": "20eefd8663eea6130de4efc80273a888f31b5b9c",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/baseline-reconciliation-register.md",
+      "sha256": "0ac5cd0ccd100a1daf79df5b06cb3814d52ff202258e9bde60fb65cb9d6776c4",
+      "git_blob_sha": "54c0ec910c2c5e62adcd6fbfdf4a68553d36ecb8",
+      "size": 14431,
+      "remote_blob_sha": "54c0ec910c2c5e62adcd6fbfdf4a68553d36ecb8",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/coverage-inventory.csv",
+      "sha256": "e33281af19310a0b78219c0672d71c2636541227dd61b32aad6757ed15dad5da",
+      "git_blob_sha": "72e50f9b34104d386403df7e5537ca6172dda0bf",
+      "size": 22223,
+      "remote_blob_sha": "72e50f9b34104d386403df7e5537ca6172dda0bf",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/coverage-review.md",
+      "sha256": "278f15a2d493afae13581ad8449c7dbec8e09365ce5762bbb18049f272d437c0",
+      "git_blob_sha": "4a503c272a016e38f38f8c6d77a5d5bf1af08b96",
+      "size": 12560,
+      "remote_blob_sha": "4a503c272a016e38f38f8c6d77a5d5bf1af08b96",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/functional-requirements-catalogue.csv",
+      "sha256": "ff56f28f0f7f27bc139c7f2b2a0e12f79d82045421f144367264b92fc07ae8c3",
+      "git_blob_sha": "af493758a04a3d33f65f9e1c411efd8dfb99b284",
+      "size": 191068,
+      "remote_blob_sha": "af493758a04a3d33f65f9e1c411efd8dfb99b284",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/non-functional-requirements-catalogue.csv",
+      "sha256": "c84f02f06f7d320b35a26fb4e59236fb8cfb2b6d3412706065e8f8e3ceaa001f",
+      "git_blob_sha": "7832807b660885d196b04fb9c4f182b9a823a8b5",
+      "size": 158687,
+      "remote_blob_sha": "7832807b660885d196b04fb9c4f182b9a823a8b5",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/product-requirements-specification.md",
+      "sha256": "c91c1402336ed4adb40ebe1af5d4f11c743afc9286d52022630b3cfd9f71c71f",
+      "git_blob_sha": "c8f6c4c87e4c7e3a3bd09938dab8b00f57df857c",
+      "size": 14811,
+      "remote_blob_sha": "c8f6c4c87e4c7e3a3bd09938dab8b00f57df857c",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/requirements-acceptance-verification-matrix.csv",
+      "sha256": "0d9b22e7b3e2dd14448c487a17cba92be1682edd2db4ebcac40153430fd82814",
+      "git_blob_sha": "e67abe34e01f704e69e1a1fefbad04af7d721f97",
+      "size": 230778,
+      "remote_blob_sha": "e67abe34e01f704e69e1a1fefbad04af7d721f97",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/requirements-engineering-plan.md",
+      "sha256": "c05e13f5d4ad3fda0b44b5bd4603d19c3d68dcd3d99c27c022c296acdaeb788e",
+      "git_blob_sha": "922eb9a92c430b6ddf240b0708e700eb2d637d04",
+      "size": 17709,
+      "remote_blob_sha": "922eb9a92c430b6ddf240b0708e700eb2d637d04",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/requirements-quality-review-report.md",
+      "sha256": "844f44606d7b3331c60260494339edfde9ec93614e2f13b49ed23a5255ab418a",
+      "git_blob_sha": "e26026291af523915789d56dac6fdd0de52a6de9",
+      "size": 16842,
+      "remote_blob_sha": "e26026291af523915789d56dac6fdd0de52a6de9",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/requirements-verification-case-catalogue.csv",
+      "sha256": "424e958b100fc0d9ab5a2c1ae42a808df7aa5d77882502915688357494c81dd8",
+      "git_blob_sha": "ac36482103f131bcc0d275ab9f9852ad72f23304",
+      "size": 1425967,
+      "remote_blob_sha": "ac36482103f131bcc0d275ab9f9852ad72f23304",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/requirements-verification-criterion-register.csv",
+      "sha256": "87b1cfc24edd6ac394f721f0cefa0ee5d1bf180bc15ba0d25a57a2ae113e22a4",
+      "git_blob_sha": "9bc7855fdb4959ca1a161ba5b62fcecdf064ccea",
+      "size": 147574,
+      "remote_blob_sha": "9bc7855fdb4959ca1a161ba5b62fcecdf064ccea",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/s01-early-validation.md",
+      "sha256": "29572c8ee1a4c59b77688313fe91a4b3920fb949bea500f8f9a5cbf68f5ed0a7",
+      "git_blob_sha": "309cbe85b2511d070b2397e61dfaeb3b1ac24afc",
+      "size": 10391,
+      "remote_blob_sha": "309cbe85b2511d070b2397e61dfaeb3b1ac24afc",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/source-mapping-review.md",
+      "sha256": "a6f7965181892bcc841449ca70fa54b2ac8f7e6a867882db4728fe43aef3eba7",
+      "git_blob_sha": "b50deb535445ae700f14e31e210bc835b8e45616",
+      "size": 22316,
+      "remote_blob_sha": "b50deb535445ae700f14e31e210bc835b8e45616",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/step-1.2-closure-review.md",
+      "sha256": "2323d178f260a691ae1d259b7656411173091a1c5501162844b7d92f64cad40c",
+      "git_blob_sha": "c45dc951d77ad4165d88f6ec5106e826334035f4",
+      "size": 19453,
+      "remote_blob_sha": "c45dc951d77ad4165d88f6ec5106e826334035f4",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-backward-reconciliation.csv",
+      "sha256": "a245e9ca0a53c8fef3feb691bb4e18b370aad141d3448e134ddd7d39ead2cd65",
+      "git_blob_sha": "71b4d4f9a11e95811224bcb7207b075a69d95861",
+      "size": 160845,
+      "remote_blob_sha": "71b4d4f9a11e95811224bcb7207b075a69d95861",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-conditional-dispositions-retained.csv",
+      "sha256": "b00af68a26d6b50714397af4650d20d7ead3e15c2cc0fd1828b8af688f92b8e3",
+      "git_blob_sha": "ea4d3e6268f16ef5549665fd261c66e52f2106fb",
+      "size": 10517,
+      "remote_blob_sha": "ea4d3e6268f16ef5549665fd261c66e52f2106fb",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-cross-cutting-review.csv",
+      "sha256": "05f466d848e72d342a7f1838279a0d1b5ebc0a46ab3039e5ee967aa6142da7c1",
+      "git_blob_sha": "1ec46e4fdb33867607d343cb813e66c843d47259",
+      "size": 26186,
+      "remote_blob_sha": "1ec46e4fdb33867607d343cb813e66c843d47259",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-final-documentary-owner-acceptance.md",
+      "sha256": "79ccdd82b964b68cbcef2eecd9afed53e124652bb52c85479db153013f1c3fa6",
+      "git_blob_sha": "c5cd0e4cd86c77870b3033956e41ba4484cadb96",
+      "size": 4162,
+      "remote_blob_sha": "c5cd0e4cd86c77870b3033956e41ba4484cadb96",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-final-owner-acceptance-register.csv",
+      "sha256": "7f444ef7cdd98f12dd62c2f5326e527b5f2508307f83dc3d7fe4b8a771c27d77",
+      "git_blob_sha": "124ce72c4cb256e4b1d2dd6a6b54156e1e7fb3b1",
+      "size": 74023,
+      "remote_blob_sha": "124ce72c4cb256e4b1d2dd6a6b54156e1e7fb3b1",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-finding-disposition-register.csv",
+      "sha256": "9bc5b46e1119a62979b1b8f7a1b8ecc71454065be24e0bd2aa8bf9e700f5ddd4",
+      "git_blob_sha": "6a377f022dddc6f183171c38919e666a5e35411b",
+      "size": 26827,
+      "remote_blob_sha": "6a377f022dddc6f183171c38919e666a5e35411b",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-mandatory-gap-disposition-register.csv",
+      "sha256": "e0ac16e6f53269d47cbba33a56125c647917abac5e6e0e74c35fe87c3ebf752a",
+      "git_blob_sha": "e9922f5ed2eebef8f35959d65ee5a4a95d8dbb1a",
+      "size": 98471,
+      "remote_blob_sha": "e9922f5ed2eebef8f35959d65ee5a4a95d8dbb1a",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-open-decisions.csv",
+      "sha256": "0e4e09258180952097d62368e3a2878aeb2218d5a55fdf4014a41ca341187cc9",
+      "git_blob_sha": "8516eb3c8c09f308f47549bc58a5d8a24562a89e",
+      "size": 8404,
+      "remote_blob_sha": "8516eb3c8c09f308f47549bc58a5d8a24562a89e",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-qr020-subaction-reconciliation.csv",
+      "sha256": "e2868dab3e409e2d6c214eab44334471ff6a1c3938832ba90d299374797baeca",
+      "git_blob_sha": "737f72ad3060b3fad5554e057d0b695f43da24de",
+      "size": 48578,
+      "remote_blob_sha": "737f72ad3060b3fad5554e057d0b695f43da24de",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-root-target-reconciliation.csv",
+      "sha256": "f35fcc43adac894e3c7531e433144941c7ba599c37be5d39b0cc8939328cb1bc",
+      "git_blob_sha": "bcc62b9e1169e8c075bf14ef9a3ab19192861e89",
+      "size": 80844,
+      "remote_blob_sha": "bcc62b9e1169e8c075bf14ef9a3ab19192861e89",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-s01-chain-context.csv",
+      "sha256": "d673da6cd131ff137f5f2653a37cfb21961adef5c734ad3340fd57840e8fbc2a",
+      "git_blob_sha": "fdc3d0effafd219f9fa21968a958de7bfd9250e5",
+      "size": 54948,
+      "remote_blob_sha": "fdc3d0effafd219f9fa21968a958de7bfd9250e5",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-s01-extended-probes.csv",
+      "sha256": "e71856613e38df7b89bee9ded3627bc9793978fb6c924f0aa101bebc9c24ac65",
+      "git_blob_sha": "d7e124376bf700416212d50e3a08f6a71c5b048f",
+      "size": 2297,
+      "remote_blob_sha": "d7e124376bf700416212d50e3a08f6a71c5b048f",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-source-association-review.csv",
+      "sha256": "76a3daab9077ceef84cc3d7e49c9e3a155936896acec9c3b9ebbd6f388a9acdc",
+      "git_blob_sha": "ca390f0be374f73129d6c7a82cf465b7fe2ad604",
+      "size": 620123,
+      "remote_blob_sha": "ca390f0be374f73129d6c7a82cf465b7fe2ad604",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-source-point-review.csv",
+      "sha256": "c1a181bc1ddbeb3f93a6fe86a45249e315bd0933be328ed62646e68b8bed1907",
+      "git_blob_sha": "2a7bbbb7fcfb434ca459acf73a42a00b8153c929",
+      "size": 161833,
+      "remote_blob_sha": "2a7bbbb7fcfb434ca459acf73a42a00b8153c929",
+      "ok": true
+    },
+    {
+      "path": "docs/requirements/wp05-trace-only-retained.csv",
+      "sha256": "f2c58da8130f903b42452b87ca691ad41d0b58f6c9161fae14dd93046991f87e",
+      "git_blob_sha": "be436262b9dc3302b30648f5a00e4d2f56c4b0e3",
+      "size": 5496,
+      "remote_blob_sha": "be436262b9dc3302b30648f5a00e4d2f56c4b0e3",
+      "ok": true
+    },
+    {
+      "path": "scripts/validation/check_requirements_coverage.py",
+      "sha256": "d126d8d9ce1a6cc141fbf0d307a6106bac4183b5bf8a2e8b8513ff5a27046e29",
+      "git_blob_sha": "395a1c0a2fb260604f96f74a2a9cd22b46d1bd35",
+      "size": 9566,
+      "remote_blob_sha": "395a1c0a2fb260604f96f74a2a9cd22b46d1bd35",
+      "ok": true
+    },
+    {
+      "path": "scripts/validation/test_requirements_coverage.py",
+      "sha256": "cb1bd2fd8c63576f09969c3844acaa8041b6e2e5b082f156e986b8364dfcba9e",
+      "git_blob_sha": "315e71cd6c1a8ea805ad3ba4de04be5e9f5fde21",
+      "size": 12480,
+      "remote_blob_sha": "315e71cd6c1a8ea805ad3ba4de04be5e9f5fde21",
+      "ok": true
+    },
+    {
+      "path": "scripts/validation/test_s01_walkthrough.py",
+      "sha256": "df02a5647c768303684ae355e2c66b7ec1a506abf5ce486de7fc15438aed0b4e",
+      "git_blob_sha": "c18057428400e0c357be056ef36bb17f5332ab72",
+      "size": 10683,
+      "remote_blob_sha": "c18057428400e0c357be056ef36bb17f5332ab72",
+      "ok": true
+    }
+  ]
+}
