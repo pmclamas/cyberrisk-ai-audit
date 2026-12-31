@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" role="img" aria-labelledby="title desc">
+<title id="title">System context and actors — V1.0</title>
+<desc id="desc">The local platform receives synthetic files and curated references, exchanges human requests and decisions with a single operator and exchanges untrusted model results locally. Views and exports expose only scoped data. Eight simulated perspectives have no direct system access.</desc>
+<defs>
+<marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#08786f"/></marker>
+</defs>
+<g font-family="DejaVu Sans, sans-serif"><rect x="0" y="0" width="1440" height="1024" rx="0" fill="#f4f7f8" stroke="none"/>
+<text x="46" y="45" fill="#08786f" font-weight="700" font-size="16">CYBERRISK  /  V1.0     •     ARCH-CTX-001     /     31 DEC 2026</text>
+<text x="46" y="99" fill="#102d44" font-weight="700" font-size="43">System context and actors</text>
+<text x="1162" y="91" fill="#85510d" font-weight="700" font-size="17">WP01   /   V0.2</text>
+<rect x="46" y="128" width="1348" height="144" rx="14" fill="#e1eaf1" stroke="none"/>
+<text x="69" y="160" fill="#335471" font-weight="700" font-size="17">MHG   /   SIMULATED PERSPECTIVES</text>
+<text x="483" y="160" fill="#203f54" font-weight="400" font-size="18">The operator represents these roles. None has a direct access channel.</text>
+<text x="69" y="201" fill="#456784" font-weight="700" font-size="15">R-01</text>
+<text x="124" y="201" fill="#203f54" font-weight="400" font-size="18">Executive management</text>
+<text x="396" y="201" fill="#456784" font-weight="700" font-size="15">R-02</text>
+<text x="451" y="201" fill="#203f54" font-weight="400" font-size="18">CISO / IT Security Manager</text>
+<text x="735" y="201" fill="#456784" font-weight="700" font-size="15">R-03</text>
+<text x="790" y="201" fill="#203f54" font-weight="400" font-size="18">Clinical Safety Lead</text>
+<text x="1123" y="201" fill="#456784" font-weight="700" font-size="15">R-04</text>
+<text x="1178" y="201" fill="#203f54" font-weight="400" font-size="18">DPO</text>
+<text x="69" y="241" fill="#456784" font-weight="700" font-size="15">R-05</text>
+<text x="124" y="241" fill="#203f54" font-weight="400" font-size="18">AI System Owner</text>
+<text x="396" y="241" fill="#456784" font-weight="700" font-size="15">R-06</text>
+<text x="451" y="241" fill="#203f54" font-weight="400" font-size="18">Billing / Finance Owner</text>
+<text x="735" y="241" fill="#456784" font-weight="700" font-size="15">R-07</text>
+<text x="790" y="241" fill="#203f54" font-weight="400" font-size="18">Procurement / Vendor Manager</text>
+<text x="1123" y="241" fill="#456784" font-weight="700" font-size="15">R-08</text>
+<text x="1178" y="241" fill="#203f54" font-weight="400" font-size="18">Internal Auditor</text>
+<rect x="46" y="323" width="386" height="154" rx="13" fill="#ffffff" stroke="#c6d6df"/>
+<text x="67" y="355" fill="#08786f" font-weight="700" font-size="16">IF-01 · IF-02 · IF-03 · IF-04</text>
+<text x="67" y="392" fill="#102d44" font-weight="700" font-size="23">Synthetic lab files</text>
+<text x="67" y="426" fill="#203f54" font-weight="400" font-size="18">Inventory, IAM, disruption, billing</text>
+<text x="67" y="452" fill="#203f54" font-weight="400" font-size="18">and AI cases with expected results</text>
+<rect x="46" y="505" width="386" height="154" rx="13" fill="#ffffff" stroke="#c6d6df"/>
+<text x="67" y="537" fill="#08786f" font-weight="700" font-size="16">IF-05</text>
+<text x="67" y="574" fill="#102d44" font-weight="700" font-size="23">Supplier records</text>
+<text x="67" y="608" fill="#203f54" font-weight="400" font-size="18">Software, backup, cloud and model</text>
+<text x="67" y="634" fill="#203f54" font-weight="400" font-size="18">dependencies across S02 and S03</text>
+<rect x="46" y="687" width="386" height="154" rx="13" fill="#ffffff" stroke="#c6d6df"/>
+<text x="67" y="719" fill="#08786f" font-weight="700" font-size="16">IF-06</text>
+<text x="67" y="756" fill="#102d44" font-weight="700" font-size="23">Curated references</text>
+<text x="67" y="790" fill="#203f54" font-weight="400" font-size="18">Policies, permitted source details,</text>
+<text x="67" y="816" fill="#203f54" font-weight="400" font-size="18">versions and applicability context</text>
+<rect x="1008" y="323" width="386" height="154" rx="13" fill="#ffffff" stroke="#c6d6df"/>
+<text x="1029" y="355" fill="#08786f" font-weight="700" font-size="16">IF-10 · IF-11</text>
+<text x="1029" y="392" fill="#102d44" font-weight="700" font-size="23">Local access</text>
+<text x="1029" y="426" fill="#203f54" font-weight="400" font-size="18">Scoped API retrieval, dashboard</text>
+<text x="1029" y="452" fill="#203f54" font-weight="400" font-size="18">filters and operator views</text>
+<rect x="1008" y="505" width="386" height="154" rx="13" fill="#ffffff" stroke="#c6d6df"/>
+<text x="1029" y="537" fill="#08786f" font-weight="700" font-size="16">IF-12 · IF-13</text>
+<text x="1029" y="574" fill="#102d44" font-weight="700" font-size="23">Local destinations</text>
+<text x="1029" y="608" fill="#203f54" font-weight="400" font-size="18">PDF, CSV and JSON exports,</text>
+<text x="1029" y="634" fill="#203f54" font-weight="400" font-size="18">plus minimised diagnostics</text>
+<rect x="1008" y="687" width="386" height="154" rx="13" fill="#ffffff" stroke="#c6d6df"/>
+<text x="1029" y="719" fill="#995c10" font-weight="700" font-size="16">IF-08 · IF-09   /   UNTRUSTED</text>
+<text x="1029" y="756" fill="#102d44" font-weight="700" font-size="23">Isolated local model</text>
+<text x="1029" y="790" fill="#203f54" font-weight="400" font-size="18">Conditional evaluation and scoped</text>
+<text x="1029" y="816" fill="#203f54" font-weight="400" font-size="18">read-only assistance. No approvals.</text>
+<rect x="505" y="323" width="430" height="138" rx="14" fill="#d4f1eb" stroke="#9ccfc4"/>
+<text x="527" y="356" fill="#06665e" font-weight="700" font-size="16">OP-01    /    IF-07 · IF-09</text>
+<text x="527" y="393" fill="#0b403f" font-weight="700" font-size="23">Authorised local operator</text>
+<text x="527" y="425" fill="#0b403f" font-weight="400" font-size="18">Requests, review and human decisions</text>
+<rect x="505" y="520" width="430" height="321" rx="14" fill="#102d44" stroke="none"/>
+<text x="531" y="556" fill="#7fdfcc" font-weight="700" font-size="16">PRODUCT BOUNDARY   /   LOCAL</text>
+<text x="531" y="605" fill="#ffffff" font-weight="700" font-size="29">CyberRisk &amp; AI Audit</text>
+<text x="531" y="642" fill="#ffffff" font-weight="700" font-size="29">Intelligence Platform</text>
+<rect x="531" y="665" width="367" height="1" rx="0" fill="#547288" stroke="none"/>
+<text x="531" y="705" fill="#edf5ff" font-weight="400" font-size="18">Assess controls and preserve evidence.</text>
+<text x="531" y="737" fill="#edf5ff" font-weight="400" font-size="18">Record risk, treatment and retests.</text>
+<text x="531" y="769" fill="#edf5ff" font-weight="400" font-size="18">Review AI outputs and financial impact.</text>
+<text x="531" y="801" fill="#edf5ff" font-weight="400" font-size="18">Present traceable reports.</text>
+<path d="M720 466 L720 515" fill="none" stroke="#08786f" stroke-width="3" marker-start="url(#tip)" marker-end="url(#tip)"/>
+<path d="M432 400 H468 V548 H500" stroke="#08786f" stroke-width="3" fill="none" marker-end="url(#tip)"/><path d="M940 548 H972 V400 H1003" stroke="#08786f" stroke-width="3" fill="none" marker-start="url(#tip)" marker-end="url(#tip)"/><path d="M432 582 L500 582" fill="none" stroke="#08786f" stroke-width="3"  marker-end="url(#tip)"/>
+<path d="M432 764 L500 764" fill="none" stroke="#08786f" stroke-width="3"  marker-end="url(#tip)"/>
+<path d="M935 582 L1003 582" fill="none" stroke="#08786f" stroke-width="3"  marker-end="url(#tip)"/>
+<path d="M940 764 L1003 764" fill="none" stroke="#08786f" stroke-width="3" marker-start="url(#tip)" marker-end="url(#tip)"/>
+<rect x="46" y="875" width="1348" height="1" rx="0" fill="#bacdd7" stroke="none"/>
+<path d="M51 911 L102 911" fill="none" stroke="#08786f" stroke-width="3"  marker-end="url(#tip)"/>
+<text x="122" y="917" fill="#203f54" font-weight="400" font-size="17">One-way exchange</text>
+<path d="M354 911 L407 911" fill="none" stroke="#08786f" stroke-width="3" marker-start="url(#tip)" marker-end="url(#tip)"/>
+<text x="428" y="917" fill="#203f54" font-weight="400" font-size="17">Request and response</text>
+<text x="724" y="917" fill="#335471" font-weight="400" font-size="17">Logical exchanges only. No transport or deployment choice.</text>
+<text x="46" y="965" fill="#85510d" font-weight="700" font-size="18">Outside V1.0</text>
+<text x="202" y="965" fill="#203f54" font-weight="400" font-size="18">Live hospital connections, real patient data, clinical inference, autonomous approval and public deployment.</text>
+</g></svg>
