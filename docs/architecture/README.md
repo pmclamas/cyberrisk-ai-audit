@@ -6,6 +6,17 @@ This directory contains the architectural documentation for the CyberRisk & AI A
 
 Architectural documentation describes the system structure, component responsibilities, interfaces, data flows, security boundaries and design rationale.
 
+## System context and domain boundaries
+
+Start with the [architecture review](architecture-review.md) for scope, revision history, open decisions and the limits of the documentary evidence. The review identifies the baseline and explains how to read the trace index in either direction.
+
+| Question | View |
+|---|---|
+| Who interacts with the platform? | [System context and actors](system-context-and-actors.md) |
+| Who owns an observation or decision? | [Responsibilities](domain-responsibilities.md) and [ownership matrix](information-ownership.md) |
+| What may cross a trust boundary? | [Information flows](information-flows-and-trust-boundaries.md), [register](trust-boundary-register.tsv) and [scenarios](scenario-boundary-review.md) |
+| Which requirements and pending decisions matter? | [Requirement review](architectural-requirements-review.tsv), [trace index](architecture-trace-index.tsv) and [decision impacts](decision-impacts.tsv) |
+
 ## Planned Documentation
 
 - System Architecture Overview.
